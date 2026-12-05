@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T18:57:41.601418Z",
-    "show_count": 214,
+    "last_updated": "2026-12-05T18:49:04.373497Z",
+    "show_count": 213,
     "sources": [
       "todaytix",
       "playbill",
@@ -25,28 +25,28 @@
         "cheapest": 130,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 94,
-        "review_count": 27487,
+        "review_count": 27494,
         "adjectives": [
-          "Enchanting",
-          "Great singing",
           "Delightful",
+          "Great singing",
           "Entertaining",
+          "Enchanting",
           "Clever"
         ]
       },
       "lat": 40.7623619,
       "lng": -73.9852044,
       "tags": [
-        "drama",
-        "family-kid-friendly",
         "film-tv",
-        "award-winners",
-        "classic",
         "must-see",
+        "family-kid-friendly",
+        "drama",
+        "classic",
+        "award-winners",
         "halloween"
       ]
     },
@@ -66,27 +66,27 @@
         "cheapest": 73,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 86,
-        "review_count": 9596,
+        "review_count": 9597,
         "adjectives": [
           "Funny",
-          "Delightful",
-          "Entertaining",
           "Clever",
-          "Great singing"
+          "Great singing",
+          "Entertaining",
+          "Delightful"
         ]
       },
       "lat": 40.7612355,
       "lng": -73.9849903,
       "tags": [
+        "stars-on-stage",
         "drama",
-        "award-winners",
-        "revival",
         "classic",
-        "stars-on-stage"
+        "award-winners",
+        "revival"
       ]
     },
     {
@@ -102,30 +102,30 @@
       "playbill_url": "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/42",
       "price": {
-        "cheapest": 122,
+        "cheapest": 112,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 92,
-        "review_count": 15307,
+        "review_count": 15309,
         "adjectives": [
           "Delightful",
           "Entertaining",
-          "Great staging",
           "Enchanting",
+          "Great staging",
           "Must see"
         ]
       },
       "lat": 40.758063,
       "lng": -73.9862053,
       "tags": [
-        "family-kid-friendly",
         "film-tv",
-        "award-winners",
+        "must-see",
+        "family-kid-friendly",
         "classic",
-        "must-see"
+        "award-winners"
       ]
     },
     {
@@ -141,27 +141,27 @@
       "playbill_url": "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/105",
       "price": {
-        "cheapest": 89,
+        "cheapest": 103,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 88,
-        "review_count": 9256,
+        "review_count": 9265,
         "adjectives": [
+          "Entertaining",
           "Delightful",
-          "Great staging",
-          "Funny",
           "Enchanting",
-          "Entertaining"
+          "Funny",
+          "Great staging"
         ]
       },
       "lat": 40.756,
       "lng": -73.9880631,
       "tags": [
-        "family-kid-friendly",
         "film-tv",
+        "family-kid-friendly",
         "adventure",
         "award-winners"
       ]
@@ -182,26 +182,26 @@
         "cheapest": 89,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 91,
-        "review_count": 17761,
+        "review_count": 17768,
         "adjectives": [
           "Entertaining",
-          "Funny",
           "Raunchy",
           "Clever",
-          "Hilarious"
+          "Hilarious",
+          "Funny"
         ]
       },
       "lat": 40.7611047,
       "lng": -73.9857404,
       "tags": [
+        "comedy",
+        "must-see",
         "satire",
         "award-winners",
-        "must-see",
-        "comedy",
         "rush-available"
       ]
     },
@@ -221,28 +221,28 @@
         "cheapest": 112,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 96,
-        "review_count": 16395,
+        "review_count": 16396,
         "adjectives": [
           "Must see",
           "Entertaining",
           "Absorbing",
-          "Ambitious",
-          "Clever"
+          "Clever",
+          "Ambitious"
         ]
       },
       "lat": 40.7590309,
       "lng": -73.9867479,
       "tags": [
-        "drama",
-        "family-kid-friendly",
-        "romance",
-        "award-winners",
         "must-see",
-        "history"
+        "family-kid-friendly",
+        "drama",
+        "history",
+        "romance",
+        "award-winners"
       ]
     },
     {
@@ -261,11 +261,11 @@
         "cheapest": 159,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "revival",
-        "classic"
+        "classic",
+        "revival"
       ]
     },
     {
@@ -284,7 +284,7 @@
         "cheapest": 61,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7160935,
       "lng": -74.0058928,
@@ -310,17 +310,17 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 86,
-        "review_count": 506,
+        "review_count": 509,
         "adjectives": [
-          "Clever",
-          "Funny",
           "Great acting",
+          "Clever",
+          "Delightful",
           "Entertaining",
-          "Delightful"
+          "Funny"
         ]
       },
       "lat": 40.7160935,
@@ -344,7 +344,7 @@
         "cheapest": 190,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7579803,
       "lng": -73.974769,
@@ -366,7 +366,7 @@
         "cheapest": 45,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7728705,
       "lng": -73.9847923,
@@ -391,7 +391,7 @@
         "cheapest": 45,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7728705,
       "lng": -73.9847923,
@@ -416,15 +416,15 @@
         "cheapest": 45,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7728705,
       "lng": -73.9847923,
       "tags": [
-        "drama",
-        "classic",
         "biography",
-        "history"
+        "drama",
+        "history",
+        "classic"
       ]
     },
     {
@@ -442,7 +442,7 @@
         "cheapest": 55,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7728705,
       "lng": -73.9847923,
@@ -465,17 +465,17 @@
         "cheapest": 55,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 94,
         "review_count": 155,
         "adjectives": [
+          "Great acting",
           "Great staging",
-          "Absorbing",
-          "Great singing",
           "Entertaining",
-          "Great acting"
+          "Absorbing",
+          "Great singing"
         ]
       },
       "lat": 40.7728705,
@@ -500,17 +500,17 @@
         "cheapest": 55,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 91,
-        "review_count": 243,
+        "review_count": 247,
         "adjectives": [
-          "Enchanting",
-          "Great singing",
           "Delightful",
           "Absorbing",
-          "Entertaining"
+          "Entertaining",
+          "Enchanting",
+          "Great singing"
         ]
       },
       "lat": 40.7728705,
@@ -535,17 +535,17 @@
         "cheapest": 45,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 85,
         "review_count": 153,
         "adjectives": [
-          "Great singing",
           "Great staging",
           "Enchanting",
+          "Delightful",
           "Entertaining",
-          "Delightful"
+          "Great singing"
         ]
       },
       "lat": 40.7728705,
@@ -572,17 +572,17 @@
         "cheapest": 55,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 89,
         "review_count": 128,
         "adjectives": [
-          "Great staging",
           "Absorbing",
+          "Great staging",
           "Delightful",
-          "Great singing",
-          "Entertaining"
+          "Entertaining",
+          "Great singing"
         ]
       },
       "lat": 40.7728705,
@@ -610,16 +610,16 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 82,
         "review_count": 795,
         "adjectives": [
           "Delightful",
-          "Clever",
-          "Enchanting",
           "Entertaining",
+          "Enchanting",
+          "Clever",
           "Absorbing"
         ]
       },
@@ -642,27 +642,27 @@
       "playbill_url": "https://playbill.com/production/the-play-that-goes-wrong-off-broadway-new-world-stages-stage-4-2019",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/14790",
       "price": {
-        "cheapest": 158,
+        "cheapest": 138,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 87,
-        "review_count": 4490,
+        "review_count": 4491,
         "adjectives": [
           "Funny",
           "Clever",
-          "Delightful",
           "Hilarious",
+          "Delightful",
           "Entertaining"
         ]
       },
       "lat": 40.7627588,
       "lng": -73.9875605,
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -679,17 +679,17 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 93,
-        "review_count": 677,
+        "review_count": 679,
         "adjectives": [
-          "Entertaining",
+          "Clever",
           "Delightful",
-          "Funny",
           "Great acting",
-          "Clever"
+          "Funny",
+          "Entertaining"
         ]
       },
       "lat": 40.7627588,
@@ -713,10 +713,10 @@
       "playbill_url": "https://playbill.com/production/a-kidman-carol-off-broadway-new-world-stages-stage-3-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48341",
       "price": {
-        "cheapest": 59,
+        "cheapest": 31,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7627588,
       "lng": -73.9875605,
@@ -739,7 +739,7 @@
         "cheapest": 85,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7627588,
       "lng": -73.9875605,
@@ -763,29 +763,29 @@
         "cheapest": 71,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 93,
-        "review_count": 13072,
+        "review_count": 13086,
         "adjectives": [
-          "Great staging",
+          "Clever",
           "Enchanting",
           "Absorbing",
           "Entertaining",
-          "Clever"
+          "Great staging"
         ]
       },
       "lat": 40.7567924,
       "lng": -73.9874615,
       "tags": [
-        "drama",
+        "stars-on-stage",
+        "must-see",
         "family-kid-friendly",
+        "drama",
         "adventure",
         "award-winners",
-        "must-see",
-        "halloween",
-        "stars-on-stage"
+        "halloween"
       ]
     },
     {
@@ -805,7 +805,7 @@
         "cheapest": 139,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "revival"
@@ -827,30 +827,30 @@
         "cheapest": 72,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 92,
-        "review_count": 8124,
+        "review_count": 8131,
         "adjectives": [
-          "Great staging",
-          "Entertaining",
           "Absorbing",
+          "Entertaining",
+          "Great singing",
           "Enchanting",
-          "Great singing"
+          "Great staging"
         ]
       },
       "lat": 40.760681,
       "lng": -73.9855847,
       "tags": [
-        "drama",
+        "stars-on-stage",
+        "must-see",
         "family-kid-friendly",
+        "sci-fi-fantasy",
+        "drama",
         "romance",
         "award-winners",
-        "sci-fi-fantasy",
-        "must-see",
-        "halloween",
-        "stars-on-stage"
+        "halloween"
       ]
     },
     {
@@ -870,17 +870,17 @@
         "cheapest": 56,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 95,
-        "review_count": 187,
+        "review_count": 188,
         "adjectives": [
-          "Great acting",
-          "Entertaining",
-          "Must see",
+          "Enchanting",
           "Delightful",
-          "Enchanting"
+          "Must see",
+          "Great acting",
+          "Entertaining"
         ]
       },
       "tags": [
@@ -904,23 +904,23 @@
         "cheapest": 80,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 95,
         "review_count": 352,
         "adjectives": [
-          "Funny",
-          "Absorbing",
+          "Entertaining",
           "Great acting",
           "Delightful",
-          "Entertaining"
+          "Funny",
+          "Absorbing"
         ]
       },
       "tags": [
+        "comedy",
         "drama",
-        "adventure",
-        "comedy"
+        "adventure"
       ]
     },
     {
@@ -937,7 +937,7 @@
         "cheapest": 80,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 84,
@@ -968,7 +968,7 @@
         "cheapest": 80,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 98,
@@ -980,9 +980,9 @@
         ]
       },
       "tags": [
+        "must-see",
         "drama",
-        "revival",
-        "must-see"
+        "revival"
       ]
     },
     {
@@ -990,7 +990,7 @@
       "title": "LA TERNURA",
       "venue": "Repertorio Español / Spanish Theatre Repertory",
       "category": "off-broadway",
-      "status": "upcoming",
+      "status": "running",
       "genre": "play",
       "opening_date": "2026-12-05",
       "closing_date": "2026-12-06",
@@ -1000,7 +1000,7 @@
         "cheapest": 80,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 95,
@@ -1032,7 +1032,7 @@
         "cheapest": 72,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7616856,
       "lng": -73.9835045,
@@ -1053,14 +1053,14 @@
       "playbill_url": "https://playbill.com/production/much-ado-about-nothing-broadway-winter-garden-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/46347",
       "price": {
-        "cheapest": 97,
+        "cheapest": 112,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 90,
-        "review_count": 669,
+        "review_count": 691,
         "adjectives": []
       },
       "lat": 40.7616856,
@@ -1085,25 +1085,25 @@
         "cheapest": 82,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 89,
-        "review_count": 5380,
+        "review_count": 5387,
         "adjectives": [
           "Funny",
           "Great singing",
           "Entertaining",
-          "Delightful",
-          "Clever"
+          "Clever",
+          "Delightful"
         ]
       },
       "lat": 40.7599753,
       "lng": -73.9869664,
       "tags": [
-        "award-winners",
         "must-see",
-        "history"
+        "history",
+        "award-winners"
       ]
     },
     {
@@ -1122,7 +1122,7 @@
         "cheapest": 82,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7599753,
       "lng": -73.9869664,
@@ -1146,28 +1146,28 @@
         "cheapest": 81,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 93,
-        "review_count": 4910,
+        "review_count": 4912,
         "adjectives": [
           "Great staging",
           "Delightful",
-          "Entertaining",
           "Great acting",
+          "Entertaining",
           "Great singing"
         ]
       },
       "lat": 40.7630257,
       "lng": -73.9845198,
       "tags": [
-        "drama",
+        "biography",
+        "must-see",
         "family-kid-friendly",
         "jukebox",
-        "award-winners",
-        "must-see",
-        "biography"
+        "drama",
+        "award-winners"
       ]
     },
     {
@@ -1186,7 +1186,7 @@
         "cheapest": 240,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -1203,31 +1203,31 @@
       "playbill_url": "https://playbill.com/production/little-shop-of-horrorswestside-theatre-upstairs-2019-2020",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/24608",
       "price": {
-        "cheapest": 112,
+        "cheapest": 122,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 93,
-        "review_count": 3718,
+        "review_count": 3723,
         "adjectives": [
-          "Entertaining",
           "Funny",
-          "Delightful",
           "Clever",
-          "Great singing"
+          "Great singing",
+          "Entertaining",
+          "Delightful"
         ]
       },
       "lat": 40.759448,
       "lng": -73.9926202,
       "tags": [
+        "stars-on-stage",
+        "comedy",
+        "must-see",
         "family-kid-friendly",
         "award-winners",
-        "revival",
-        "must-see",
-        "comedy",
-        "stars-on-stage"
+        "revival"
       ]
     },
     {
@@ -1247,28 +1247,28 @@
         "cheapest": 109,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 93,
-        "review_count": 12390,
+        "review_count": 12400,
         "adjectives": [
           "Great singing",
           "Entertaining",
-          "Delightful",
+          "Clever",
           "Enchanting",
-          "Clever"
+          "Delightful"
         ]
       },
       "lat": 40.7558962,
       "lng": -73.9849328,
       "tags": [
-        "drama",
-        "family-kid-friendly",
-        "romance",
-        "jukebox",
-        "must-see",
         "stars-on-stage",
+        "must-see",
+        "family-kid-friendly",
+        "jukebox",
+        "drama",
+        "romance",
         "rush-available"
       ]
     },
@@ -1288,7 +1288,7 @@
         "cheapest": 161,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7558962,
       "lng": -73.9849328,
@@ -1312,17 +1312,17 @@
         "cheapest": 57,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 90,
-        "review_count": 485,
+        "review_count": 488,
         "adjectives": [
+          "Entertaining",
           "Raunchy",
           "Absorbing",
           "Enchanting",
-          "Delightful",
-          "Entertaining"
+          "Delightful"
         ]
       },
       "lat": 40.706153,
@@ -1347,7 +1347,7 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "comedy",
@@ -1371,17 +1371,17 @@
         "cheapest": 62,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 96,
-        "review_count": 6450,
+        "review_count": 6473,
         "adjectives": [
-          "Entertaining",
-          "Great acting",
           "Great staging",
+          "Great acting",
           "Great singing",
-          "Delightful"
+          "Delightful",
+          "Entertaining"
         ]
       },
       "lat": 40.7584859,
@@ -1407,25 +1407,25 @@
         "cheapest": 87,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 93,
-        "review_count": 4932,
+        "review_count": 4935,
         "adjectives": [
-          "Great staging",
-          "Entertaining",
           "Great singing",
+          "Great acting",
+          "Entertaining",
           "Absorbing",
-          "Great acting"
+          "Great staging"
         ]
       },
       "lat": 40.7586082,
       "lng": -73.9877405,
       "tags": [
+        "must-see",
         "drama",
-        "award-winners",
-        "must-see"
+        "award-winners"
       ]
     },
     {
@@ -1444,28 +1444,28 @@
         "cheapest": 77,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 91,
-        "review_count": 5565,
+        "review_count": 5569,
         "adjectives": [
           "Funny",
-          "Entertaining",
           "Hilarious",
+          "Delightful",
           "Clever",
-          "Delightful"
+          "Entertaining"
         ]
       },
       "lat": 40.7578694,
       "lng": -73.9845006,
       "tags": [
-        "award-winners",
+        "stars-on-stage",
+        "comedy",
         "must-see",
         "transfer",
         "history",
-        "comedy",
-        "stars-on-stage"
+        "award-winners"
       ]
     },
     {
@@ -1477,34 +1477,34 @@
       "genre": "musical",
       "opening_date": "2024-03-29",
       "description": "Join the party at this new Broadway musical based on F. Scott Fitzgerald's iconic novel. The story of a mysterious millionaire and his quest to win back his former flame is now a splashy musical that brings the Roaring Twenties to life via colorful song and dance.",
-      "image_url": "https://images.ctfassets.net/6pezt69ih962/5gSMVRUkIaY0yR6EGDqc9L/cb0d1872f758e44093a394669c6a02f2/TodayTix_-_480_x_720__1_.png",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/2I7SNloJQ5Uhm7tqDoregP/fe602dd8f9f4288d10bcb9354a65951a/TodayTix_-_480_x_720__3_.png",
       "playbill_url": "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/38749",
       "price": {
-        "cheapest": 61,
+        "cheapest": 59,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 90,
-        "review_count": 5800,
+        "review_count": 5810,
         "adjectives": [
-          "Enchanting",
           "Entertaining",
-          "Delightful",
+          "Great acting",
+          "Enchanting",
           "Great singing",
-          "Great acting"
+          "Delightful"
         ]
       },
       "lat": 40.7633982,
       "lng": -73.983355,
       "tags": [
+        "stars-on-stage",
+        "must-see",
         "drama",
         "romance",
-        "award-winners",
-        "must-see",
-        "stars-on-stage"
+        "award-winners"
       ]
     },
     {
@@ -1523,27 +1523,27 @@
         "cheapest": 77,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 95,
-        "review_count": 5991,
+        "review_count": 5995,
         "adjectives": [
-          "Great acting",
           "Moving",
-          "Absorbing",
+          "Funny",
           "Delightful",
-          "Funny"
+          "Great acting",
+          "Absorbing"
         ]
       },
       "lat": 40.756644,
       "lng": -73.9838007,
       "tags": [
-        "contemporary",
+        "stars-on-stage",
+        "comedy",
         "romance",
         "award-winners",
-        "comedy",
-        "stars-on-stage"
+        "contemporary"
       ]
     },
     {
@@ -1561,14 +1561,14 @@
         "cheapest": 68,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7579845,
       "lng": -73.9881584,
       "tags": [
+        "stars-on-stage",
         "biography",
-        "history",
-        "stars-on-stage"
+        "history"
       ]
     },
     {
@@ -1586,7 +1586,7 @@
         "cheapest": 122,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -1605,17 +1605,17 @@
         "cheapest": 65,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 86,
-        "review_count": 213,
+        "review_count": 214,
         "adjectives": [
+          "Delightful",
           "Entertaining",
-          "Great singing",
           "Great acting",
-          "Enchanting",
-          "Delightful"
+          "Great singing",
+          "Enchanting"
         ]
       },
       "lat": 40.6671417,
@@ -1640,13 +1640,13 @@
         "cheapest": 60,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.6671417,
       "lng": -73.9905171,
       "tags": [
-        "sci-fi-fantasy",
-        "comedy"
+        "comedy",
+        "sci-fi-fantasy"
       ]
     },
     {
@@ -1666,26 +1666,26 @@
         "cheapest": 72,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 93,
-        "review_count": 3689,
+        "review_count": 3703,
         "adjectives": [
-          "Absorbing",
-          "Exciting",
           "Entertaining",
-          "Clever",
-          "Great acting"
+          "Exciting",
+          "Absorbing",
+          "Great acting",
+          "Clever"
         ]
       },
       "lat": 40.7589043,
       "lng": -73.9861848,
       "tags": [
-        "drama",
         "film-tv",
-        "award-winners",
         "sci-fi-fantasy",
+        "drama",
+        "award-winners",
         "halloween"
       ]
     },
@@ -1701,10 +1701,10 @@
       "image_url": "https://images.ctfassets.net/6pezt69ih962/0JEnNqFY5MeK9qRrRGWom/d5251f30b1e91059159bfb48d3baa24f/Poster_480_x_720.png",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48253",
       "price": {
-        "cheapest": 92,
+        "cheapest": 82,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7589043,
       "lng": -73.9861848,
@@ -1726,14 +1726,14 @@
         "cheapest": 63,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 90,
-        "review_count": 3974,
+        "review_count": 3980,
         "adjectives": [
-          "Entertaining",
           "Delightful",
+          "Entertaining",
           "Funny",
           "Great acting",
           "Clever"
@@ -1742,10 +1742,10 @@
       "lat": 40.7587046,
       "lng": -73.9879846,
       "tags": [
+        "comedy",
         "family-kid-friendly",
-        "award-winners",
         "history",
-        "comedy"
+        "award-winners"
       ]
     },
     {
@@ -1761,25 +1761,25 @@
       "playbill_url": "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/42905",
       "price": {
-        "cheapest": 87,
+        "cheapest": 77,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 95,
-        "review_count": 3172,
+        "review_count": 3187,
         "adjectives": [
           "Charming",
+          "Delightful",
           "Entertaining",
           "Great acting",
-          "Delightful",
           "Great singing"
         ]
       },
       "tags": [
-        "jukebox",
         "stars-on-stage",
+        "jukebox",
         "rush-available"
       ]
     },
@@ -1799,17 +1799,17 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 92,
-        "review_count": 6739,
+        "review_count": 6758,
         "adjectives": [
-          "Great staging",
-          "Great acting",
           "Great singing",
           "Must see",
-          "Entertaining"
+          "Great staging",
+          "Entertaining",
+          "Great acting"
         ]
       },
       "lat": 40.7589003,
@@ -1834,11 +1834,11 @@
         "cheapest": 48,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -1856,7 +1856,7 @@
         "cheapest": 48,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "family-kid-friendly",
@@ -1878,12 +1878,12 @@
         "cheapest": 63,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "family-kid-friendly",
-        "classic",
-        "history"
+        "history",
+        "classic"
       ]
     },
     {
@@ -1901,7 +1901,7 @@
         "cheapest": 63,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "family-kid-friendly",
@@ -1924,29 +1924,29 @@
         "cheapest": 66,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 93,
-        "review_count": 4899,
+        "review_count": 4914,
         "adjectives": [
-          "Great acting",
-          "Delightful",
           "Entertaining",
           "Great singing",
-          "Funny"
+          "Funny",
+          "Delightful",
+          "Great acting"
         ]
       },
       "lat": 40.7643461,
       "lng": -73.9837786,
       "tags": [
-        "film-tv",
-        "revival",
-        "sci-fi-fantasy",
-        "halloween",
         "horror",
+        "stars-on-stage",
         "comedy",
-        "stars-on-stage"
+        "film-tv",
+        "sci-fi-fantasy",
+        "revival",
+        "halloween"
       ]
     },
     {
@@ -1963,23 +1963,23 @@
         "cheapest": 63,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 88,
         "review_count": 1531,
         "adjectives": [
-          "Hilarious",
+          "Clever",
+          "Entertaining",
           "Funny",
           "Delightful",
-          "Entertaining",
-          "Clever"
+          "Hilarious"
         ]
       },
       "tags": [
-        "romance",
+        "comedy",
         "satire",
-        "comedy"
+        "romance"
       ]
     },
     {
@@ -1995,21 +1995,21 @@
       "playbill_url": "https://playbill.com/production/wanted-broadway-james-earl-jones-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/44366",
       "price": {
-        "cheapest": 53,
+        "cheapest": 67,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 90,
-        "review_count": 941,
+        "review_count": 965,
         "adjectives": []
       },
       "lat": 40.7591035,
       "lng": -73.9830898,
       "tags": [
-        "family-kid-friendly",
-        "stars-on-stage"
+        "stars-on-stage",
+        "family-kid-friendly"
       ]
     },
     {
@@ -2027,26 +2027,26 @@
         "cheapest": 199,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 95,
         "review_count": 966,
         "adjectives": [
           "Must see",
-          "Great staging",
+          "Clever",
           "Entertaining",
-          "Enchanting",
-          "Clever"
+          "Great staging",
+          "Enchanting"
         ]
       },
       "lat": 40.7656726,
       "lng": -73.9812564,
       "tags": [
-        "drama",
-        "romance",
-        "adventure",
         "immersive",
+        "drama",
+        "adventure",
+        "romance",
         "rush-available"
       ]
     },
@@ -2063,27 +2063,27 @@
       "playbill_url": "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/45429",
       "price": {
-        "cheapest": 72,
+        "cheapest": 62,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
-        "score": 92,
-        "review_count": 3773,
+        "score": 91,
+        "review_count": 3782,
         "adjectives": [
-          "Delightful",
-          "Great singing",
+          "Great staging",
           "Entertaining",
           "Funny",
-          "Great staging"
+          "Great singing",
+          "Delightful"
         ]
       },
       "lat": 40.7554837,
       "lng": -73.9883023,
       "tags": [
-        "film-tv",
-        "comedy"
+        "comedy",
+        "film-tv"
       ]
     },
     {
@@ -2095,13 +2095,14 @@
       "genre": "play",
       "opening_date": "2026-12-15",
       "closing_date": "2027-02-07",
+      "description": "Clifford Odets' *Awake and Sing!* is a story of ambition, the American Dream, and the Jewish experience in a changing New York.",
       "image_url": "https://images.ctfassets.net/6pezt69ih962/6WgrKRZJ0k0qTWHZt0iTSU/295349890677f8525630eec6f5ebe47f/150548_AWAKE_TodayTix_KeyArt_480x720_Poster_KeyArt_11.13.26_FIN.jpg",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/45488",
       "price": {
         "cheapest": 82,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 86,
@@ -2117,9 +2118,9 @@
       "lat": 40.7603807,
       "lng": -73.9867276,
       "tags": [
+        "stars-on-stage",
         "drama",
-        "classic",
-        "stars-on-stage"
+        "classic"
       ]
     },
     {
@@ -2138,12 +2139,12 @@
         "cheapest": 69,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "contemporary",
+        "comedy",
         "romance",
-        "comedy"
+        "contemporary"
       ]
     },
     {
@@ -2162,7 +2163,7 @@
         "cheapest": 62,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 80,
@@ -2189,10 +2190,10 @@
       "playbill_url": "https://playbill.com/production/imitation-of-life-off-broadway-the-shed-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/46309",
       "price": {
-        "cheapest": 84,
+        "cheapest": 85,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7532813,
       "lng": -74.0026711,
@@ -2217,11 +2218,11 @@
         "cheapest": 99,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "revival",
-        "stars-on-stage"
+        "stars-on-stage",
+        "revival"
       ]
     },
     {
@@ -2238,28 +2239,28 @@
       "playbill_url": "https://playbill.com/production/heated-rivalry-the-unauthorized-musical-parody-off-broadway-the-culture-club-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/46638",
       "price": {
-        "cheapest": 87,
+        "cheapest": 129,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 94,
-        "review_count": 1076,
+        "review_count": 1079,
         "adjectives": [
-          "Funny",
-          "Great singing",
           "Great acting",
+          "Entertaining",
+          "Great singing",
           "Delightful",
-          "Entertaining"
+          "Funny"
         ]
       },
       "lat": 40.7554936,
       "lng": -73.9812059,
       "tags": [
-        "romance",
-        "satire",
         "comedy",
+        "satire",
+        "romance",
         "rush-available"
       ]
     },
@@ -2279,11 +2280,11 @@
         "cheapest": 67,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 93,
-        "review_count": 395,
+        "review_count": 416,
         "adjectives": []
       },
       "lat": 40.7588721,
@@ -2308,7 +2309,7 @@
         "cheapest": 77,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7588721,
       "lng": -73.9871508,
@@ -2330,11 +2331,11 @@
         "cheapest": 87,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 97,
-        "review_count": 977,
+        "review_count": 985,
         "adjectives": []
       },
       "lat": 40.7591227,
@@ -2358,12 +2359,12 @@
         "cheapest": 64,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "contemporary",
+        "comedy",
         "drama",
-        "comedy"
+        "contemporary"
       ]
     },
     {
@@ -2383,12 +2384,42 @@
         "cheapest": 77,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "contemporary",
-        "satire",
         "comedy",
+        "satire",
+        "contemporary",
+        "rush-available"
+      ]
+    },
+    {
+      "id": "the-heart-the-laura-pels-theatre-at-the-harold-and-miriam-steinberg-center-for-theatre",
+      "title": "The Heart",
+      "venue": "The Laura Pels Theatre at the Harold and Miriam Steinberg Center for Theatre",
+      "category": "off-broadway",
+      "status": "running",
+      "genre": "musical",
+      "opening_date": "2026-10-08",
+      "closing_date": "2026-12-13",
+      "description": "*The Heart* is an aching and thrilling new musical about how one tragic loss leads to one hopeful life, each connected by a donated heart.",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/3TTg5e2jsM4yZ3XdnfTWR6/065179c82bd095be103ed32738dfa244/480x720_Poster_Key_Art.jpg",
+      "playbill_url": "https://playbill.com/production/the-heart-off-broadway-laura-pels-theatre-2026",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/46809",
+      "price": {
+        "cheapest": 73,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-05"
+      },
+      "review": {
+        "score": 86,
+        "review_count": 349,
+        "adjectives": []
+      },
+      "tags": [
+        "drama",
+        "contemporary",
         "rush-available"
       ]
     },
@@ -2408,7 +2439,7 @@
         "cheapest": 53,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7571557,
       "lng": -73.9881192,
@@ -2431,16 +2462,16 @@
         "cheapest": 28,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 90,
         "review_count": 122,
         "adjectives": [
-          "Enchanting",
           "Delightful",
-          "Clever",
           "Great staging",
+          "Enchanting",
+          "Clever",
           "Entertaining"
         ]
       },
@@ -2465,12 +2496,12 @@
         "cheapest": 97,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "drama",
-        "classic",
-        "history"
+        "history",
+        "classic"
       ]
     },
     {
@@ -2489,11 +2520,11 @@
         "cheapest": 149,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 87,
-        "review_count": 188,
+        "review_count": 195,
         "adjectives": []
       },
       "tags": [
@@ -2515,13 +2546,13 @@
         "cheapest": 106,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -2539,7 +2570,7 @@
         "cheapest": 46,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7639353,
       "lng": -73.9794602,
@@ -2563,13 +2594,13 @@
         "cheapest": 48,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "classic",
-        "history"
+        "history",
+        "classic"
       ]
     },
     {
@@ -2587,13 +2618,13 @@
         "cheapest": 78,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "contemporary",
-        "classic"
+        "classic",
+        "contemporary"
       ]
     },
     {
@@ -2611,13 +2642,13 @@
         "cheapest": 98,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "contemporary",
-        "classic"
+        "classic",
+        "contemporary"
       ]
     },
     {
@@ -2635,13 +2666,13 @@
         "cheapest": 46,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "satire",
-        "comedy"
+        "comedy",
+        "satire"
       ]
     },
     {
@@ -2652,6 +2683,7 @@
       "status": "running",
       "genre": "play",
       "opening_date": "2026-08-14",
+      "closing_date": "2027-02-28",
       "description": "*Paranormal Activity* is a play based on the cult film about a haunting that follows a young couple.",
       "image_url": "https://images.ctfassets.net/6pezt69ih962/1qRm8PJBCyRZeAQiqCW6O4/3b3810ca6b7cc05dc30d5329bdaf03d3/PNA0002-W-TodayTix-Poster-480x720_v1.jpg",
       "playbill_url": "https://playbill.com/production/paranormal-activity-broadway-august-wilson-theatre-2026",
@@ -2660,11 +2692,11 @@
         "cheapest": 59,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 91,
-        "review_count": 3784,
+        "review_count": 3808,
         "adjectives": []
       },
       "lat": 40.763373,
@@ -2690,7 +2722,7 @@
         "cheapest": 27,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7562129,
       "lng": -73.9865339,
@@ -2712,14 +2744,14 @@
         "cheapest": 74,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7327227,
       "lng": -73.9882473,
       "tags": [
-        "revival",
-        "classic",
         "history",
+        "classic",
+        "revival",
         "rush-available"
       ]
     },
@@ -2738,16 +2770,16 @@
         "cheapest": 74,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7327227,
       "lng": -73.9882473,
       "tags": [
-        "contemporary",
-        "romance",
+        "history",
         "adventure",
+        "romance",
         "classic",
-        "history"
+        "contemporary"
       ]
     },
     {
@@ -2765,7 +2797,7 @@
         "cheapest": 43,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -2785,13 +2817,13 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "drama",
-        "crime-thriller-mystery",
         "biography",
-        "history"
+        "drama",
+        "history",
+        "crime-thriller-mystery"
       ]
     },
     {
@@ -2811,13 +2843,13 @@
         "cheapest": 76,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7586397,
       "lng": -73.9936128,
       "tags": [
-        "contemporary",
         "comedy",
+        "contemporary",
         "rush-available"
       ]
     },
@@ -2837,14 +2869,14 @@
         "cheapest": 47,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7586397,
       "lng": -73.9936128,
       "tags": [
-        "contemporary",
+        "comedy",
         "drama",
-        "comedy"
+        "contemporary"
       ]
     },
     {
@@ -2864,20 +2896,20 @@
         "cheapest": 77,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 83,
-        "review_count": 706,
+        "review_count": 718,
         "adjectives": []
       },
       "lat": 40.7578513,
       "lng": -73.9878417,
       "tags": [
         "romance",
+        "classic",
         "award-winners",
-        "revival",
-        "classic"
+        "revival"
       ]
     },
     {
@@ -2896,14 +2928,14 @@
         "cheapest": 57,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7578513,
       "lng": -73.9878417,
       "tags": [
-        "contemporary",
+        "comedy",
         "drama",
-        "comedy"
+        "contemporary"
       ]
     },
     {
@@ -2922,11 +2954,11 @@
         "cheapest": 82,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 82,
-        "review_count": 235,
+        "review_count": 241,
         "adjectives": []
       },
       "tags": [
@@ -2950,15 +2982,15 @@
         "cheapest": 69,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7293012,
       "lng": -73.992186,
       "tags": [
-        "contemporary",
+        "comedy",
         "drama",
         "romance",
-        "comedy"
+        "contemporary"
       ]
     },
     {
@@ -2976,7 +3008,7 @@
         "cheapest": 68,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7579801,
       "lng": -73.9855452,
@@ -3000,7 +3032,7 @@
         "cheapest": 68,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7579801,
       "lng": -73.9855452,
@@ -3023,7 +3055,7 @@
         "cheapest": 84,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7592532,
       "lng": -73.9892108,
@@ -3046,18 +3078,18 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 88,
-        "review_count": 348,
+        "review_count": 355,
         "adjectives": []
       },
       "lat": 40.7592532,
       "lng": -73.9892108,
       "tags": [
-        "family-kid-friendly",
         "film-tv",
+        "family-kid-friendly",
         "halloween",
         "rush-available"
       ]
@@ -3079,18 +3111,18 @@
         "cheapest": 42,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 83,
-        "review_count": 435,
+        "review_count": 447,
         "adjectives": []
       },
       "lat": 40.7333618,
       "lng": -74.0057425,
       "tags": [
-        "crime-thriller-mystery",
         "transfer",
+        "crime-thriller-mystery",
         "rush-available"
       ]
     },
@@ -3110,7 +3142,7 @@
         "cheapest": 99,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7333618,
       "lng": -74.0057425,
@@ -3132,14 +3164,14 @@
       "playbill_url": "https://playbill.com/production/midnight-off-broadway-daryl-roth-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/47251",
       "price": {
-        "cheapest": 95,
+        "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 89,
-        "review_count": 642,
+        "review_count": 650,
         "adjectives": []
       },
       "lat": 40.7352914,
@@ -3163,7 +3195,7 @@
         "cheapest": 40,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7352914,
       "lng": -73.9894585,
@@ -3186,11 +3218,11 @@
         "cheapest": 51,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "drama",
-        "comedy"
+        "comedy",
+        "drama"
       ]
     },
     {
@@ -3207,23 +3239,23 @@
       "playbill_url": "https://playbill.com/production/a-few-good-men-broadway-vivian-beaumont-theater-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/47264",
       "price": {
-        "cheapest": 62,
+        "cheapest": 201,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 90,
-        "review_count": 273,
+        "review_count": 285,
         "adjectives": []
       },
       "tags": [
-        "drama",
+        "stars-on-stage",
         "film-tv",
-        "crime-thriller-mystery",
-        "revival",
+        "drama",
         "classic",
-        "stars-on-stage"
+        "crime-thriller-mystery",
+        "revival"
       ]
     },
     {
@@ -3242,7 +3274,7 @@
         "cheapest": 73,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7036434,
       "lng": -73.992813,
@@ -3267,7 +3299,7 @@
         "cheapest": 43,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7036434,
       "lng": -73.992813,
@@ -3290,13 +3322,13 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7036434,
       "lng": -73.992813,
       "tags": [
-        "drama",
-        "biography"
+        "biography",
+        "drama"
       ]
     },
     {
@@ -3314,13 +3346,13 @@
         "cheapest": 33,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7036434,
       "lng": -73.992813,
       "tags": [
-        "classic",
-        "comedy"
+        "comedy",
+        "classic"
       ]
     },
     {
@@ -3339,7 +3371,7 @@
         "cheapest": 101,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7591662,
       "lng": -73.9859015,
@@ -3364,7 +3396,7 @@
         "cheapest": 62,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7591662,
       "lng": -73.9859015,
@@ -3387,7 +3419,7 @@
         "cheapest": 97,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7603178,
       "lng": -73.9859687,
@@ -3412,17 +3444,17 @@
         "cheapest": 77,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 82,
-        "review_count": 483,
+        "review_count": 489,
         "adjectives": [
-          "Thought-provoking",
-          "Great acting",
-          "Confusing",
+          "Absorbing",
           "Ambitious",
-          "Absorbing"
+          "Confusing",
+          "Great acting",
+          "Thought-provoking"
         ]
       },
       "tags": [
@@ -3445,12 +3477,12 @@
         "cheapest": 47,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "contemporary",
+        "comedy",
         "biography",
-        "comedy"
+        "contemporary"
       ]
     },
     {
@@ -3470,15 +3502,15 @@
         "cheapest": 72,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7281864,
       "lng": -73.9874823,
       "tags": [
-        "contemporary",
-        "satire",
-        "history",
         "comedy",
+        "history",
+        "satire",
+        "contemporary",
         "rush-available"
       ]
     },
@@ -3497,7 +3529,7 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -3516,7 +3548,7 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -3536,7 +3568,7 @@
         "cheapest": 53,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7584179,
       "lng": -73.9880164,
@@ -3557,7 +3589,7 @@
         "cheapest": 46,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -3578,11 +3610,11 @@
         "cheapest": 59,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 84,
-        "review_count": 381,
+        "review_count": 385,
         "adjectives": []
       },
       "lat": 40.7567679,
@@ -3607,7 +3639,7 @@
         "cheapest": 45,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7567679,
       "lng": -73.9882358,
@@ -3630,11 +3662,11 @@
         "cheapest": 65,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 81,
-        "review_count": 234,
+        "review_count": 241,
         "adjectives": []
       },
       "tags": [
@@ -3658,7 +3690,7 @@
         "cheapest": 59,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -3677,7 +3709,7 @@
         "cheapest": 66,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "drama"
@@ -3698,7 +3730,7 @@
         "cheapest": 91,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "drama"
@@ -3719,7 +3751,7 @@
         "cheapest": 91,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -3738,7 +3770,7 @@
         "cheapest": 66,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -3757,7 +3789,7 @@
         "cheapest": 66,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "drama"
@@ -3778,7 +3810,7 @@
         "cheapest": 91,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -3797,7 +3829,7 @@
         "cheapest": 66,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -3816,7 +3848,7 @@
         "cheapest": 66,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -3835,7 +3867,7 @@
         "cheapest": 83,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "family-kid-friendly",
@@ -3859,7 +3891,7 @@
         "cheapest": 53,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7601222,
       "lng": -73.9861351,
@@ -3879,7 +3911,7 @@
         "cheapest": 179,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7601222,
       "lng": -73.9861351,
@@ -3903,11 +3935,11 @@
         "cheapest": 97,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 92,
-        "review_count": 752,
+        "review_count": 764,
         "adjectives": []
       },
       "lat": 40.758373,
@@ -3931,13 +3963,13 @@
         "cheapest": 77,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.758373,
       "lng": -73.9870903,
       "tags": [
-        "drama",
-        "stars-on-stage"
+        "stars-on-stage",
+        "drama"
       ]
     },
     {
@@ -3955,7 +3987,7 @@
         "cheapest": 33,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7672334,
       "lng": -73.9655036,
@@ -3977,7 +4009,7 @@
         "cheapest": 93,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7672334,
       "lng": -73.9655036,
@@ -4000,74 +4032,17 @@
         "cheapest": 87,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 83,
-        "review_count": 176,
+        "review_count": 180,
         "adjectives": []
       },
       "tags": [
         "crime-thriller-mystery",
         "rush-available"
       ]
-    },
-    {
-      "id": "minor-music-at-the-end-of-the-world-harvey-theater-at-bam-strong",
-      "title": "Minor Music at the End of the World",
-      "venue": "Harvey Theater at BAM Strong",
-      "category": "off-broadway",
-      "status": "running",
-      "genre": "play",
-      "opening_date": "2026-12-04",
-      "closing_date": "2026-12-06",
-      "image_url": "https://images.ctfassets.net/6pezt69ih962/6hABCfJvUjZlUHSiF6tf5z/0f5feac3213adcdf15165ff343496772/27-1422300-Today-Tix-Next-Wave-Fall-Minor-Music_480_x_720.jpg",
-      "todaytix_url": "https://www.todaytix.com/nyc/shows/48046",
-      "price": {
-        "cheapest": 61,
-        "currency": "USD",
-        "source": "todaytix",
-        "as_of": "2026-12-04"
-      },
-      "tags": []
-    },
-    {
-      "id": "the-grand-delusion-harvey-theater-at-bam-strong",
-      "title": "The Grand Delusion",
-      "venue": "Harvey Theater at BAM Strong",
-      "category": "off-broadway",
-      "status": "upcoming",
-      "genre": "play",
-      "opening_date": "2027-05-11",
-      "closing_date": "2027-06-06",
-      "image_url": "https://images.ctfassets.net/6pezt69ih962/5HMlLkMG7OgOey0JtyJ2DL/5d550f5ef88d98bb5cae8b9bd07ac0b1/27-1509800-WS-Grand-Delusion-TodayTix-480x720-1.jpg",
-      "todaytix_url": "https://www.todaytix.com/nyc/shows/48666",
-      "price": {
-        "cheapest": 36,
-        "currency": "USD",
-        "source": "todaytix",
-        "as_of": "2026-12-04"
-      },
-      "tags": []
-    },
-    {
-      "id": "human-bam-fisher-fishman-space",
-      "title": "\"HUMAN\" ",
-      "venue": "BAM Fisher (Fishman Space)",
-      "category": "off-broadway",
-      "status": "running",
-      "genre": "play",
-      "opening_date": "2026-12-02",
-      "closing_date": "2026-12-05",
-      "image_url": "https://images.ctfassets.net/6pezt69ih962/6httP5Jl4tQPDC17beSzEQ/0bde8b57ae652187a4c4a83e2e3070c5/27-1422300-Today-Tix-Next-Wave-Fall-Human_480_x_720.jpg",
-      "todaytix_url": "https://www.todaytix.com/nyc/shows/48048",
-      "price": {
-        "cheapest": 51,
-        "currency": "USD",
-        "source": "todaytix",
-        "as_of": "2026-12-04"
-      },
-      "tags": []
     },
     {
       "id": "impossible-holiday-wonders-bam-howard-gilman-opera-house",
@@ -4081,10 +4056,10 @@
       "image_url": "https://images.ctfassets.net/6pezt69ih962/4vUJF6qX7zv8f1o0HA5Kd0/bcc7d78ce077becc1765d6353d5609df/27-1422300-Today-Tix-Next-Wave-Fall-ImPossible_480_x_720.jpg",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48057",
       "price": {
-        "cheapest": 36,
+        "cheapest": 33,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.6866469,
       "lng": -73.9779506,
@@ -4105,7 +4080,7 @@
         "cheapest": 46,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.6866469,
       "lng": -73.9779506,
@@ -4126,7 +4101,7 @@
         "cheapest": 48,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4145,7 +4120,7 @@
         "cheapest": 38,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4164,7 +4139,7 @@
         "cheapest": 38,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4183,7 +4158,7 @@
         "cheapest": 53,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4202,7 +4177,7 @@
         "cheapest": 38,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4221,7 +4196,7 @@
         "cheapest": 53,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4241,13 +4216,13 @@
         "cheapest": 33,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "contemporary",
-        "drama",
+        "comedy",
         "biography",
-        "comedy"
+        "drama",
+        "contemporary"
       ]
     },
     {
@@ -4267,19 +4242,19 @@
         "cheapest": 72,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "review": {
         "score": 90,
-        "review_count": 338,
+        "review_count": 352,
         "adjectives": []
       },
       "lat": 40.7582686,
       "lng": -73.9876171,
       "tags": [
-        "family-kid-friendly",
+        "stars-on-stage",
         "film-tv",
-        "stars-on-stage"
+        "family-kid-friendly"
       ]
     },
     {
@@ -4297,7 +4272,7 @@
         "cheapest": 67,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7582686,
       "lng": -73.9876171,
@@ -4321,7 +4296,7 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "drama",
@@ -4344,12 +4319,12 @@
         "cheapest": 58,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "contemporary",
+        "comedy",
         "biography",
-        "comedy"
+        "contemporary"
       ]
     },
     {
@@ -4367,12 +4342,12 @@
         "cheapest": 57,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "drama",
-        "family-kid-friendly",
         "comedy",
+        "family-kid-friendly",
+        "drama",
         "holiday"
       ]
     },
@@ -4392,14 +4367,14 @@
         "cheapest": 78,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7633055,
       "lng": -73.9704554,
       "tags": [
-        "contemporary",
-        "drama",
         "comedy",
+        "drama",
+        "contemporary",
         "rush-available"
       ]
     },
@@ -4418,14 +4393,14 @@
         "cheapest": 78,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7633055,
       "lng": -73.9704554,
       "tags": [
+        "comedy",
         "drama",
-        "history",
-        "comedy"
+        "history"
       ]
     },
     {
@@ -4445,11 +4420,11 @@
         "cheapest": 69,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "crime-thriller-mystery",
         "comedy",
+        "crime-thriller-mystery",
         "rush-available"
       ]
     },
@@ -4468,7 +4443,7 @@
         "cheapest": 139,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "stars-on-stage"
@@ -4479,7 +4454,7 @@
       "title": "Tilt! An '80s Circus Thrill Ride",
       "venue": "New Victory Theatre",
       "category": "off-broadway",
-      "status": "upcoming",
+      "status": "running",
       "genre": "dance",
       "opening_date": "2026-12-05",
       "closing_date": "2027-01-03",
@@ -4489,7 +4464,7 @@
         "cheapest": 34,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7565319,
       "lng": -73.9874728,
@@ -4512,7 +4487,7 @@
         "cheapest": 47,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "family-kid-friendly"
@@ -4533,16 +4508,16 @@
         "cheapest": 33,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7405316,
       "lng": -73.9847625,
       "tags": [
-        "contemporary",
-        "satire",
-        "transfer",
+        "comedy",
         "biography",
-        "comedy"
+        "transfer",
+        "satire",
+        "contemporary"
       ]
     },
     {
@@ -4560,7 +4535,7 @@
         "cheapest": 320,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4576,10 +4551,10 @@
       "image_url": "https://images.ctfassets.net/6pezt69ih962/5yw767yo4vHpPGVKG15vGT/026deebbf0d3378cc213bb162ede1f4f/20261206-COE-tt-poster-480x720.jpg",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48484",
       "price": {
-        "cheapest": 91,
+        "cheapest": 57,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4598,7 +4573,7 @@
         "cheapest": 101,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4614,10 +4589,10 @@
       "image_url": "https://images.ctfassets.net/6pezt69ih962/3u1g0AllhurBhzdGBD5QBJ/9fc00993228d4300db8f5f60e96cb7f2/20261224-NYSO-tt-final-poster-480x720-.jpg",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48490",
       "price": {
-        "cheapest": 46,
+        "cheapest": 48,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4634,10 +4609,10 @@
       "playbill_url": "https://playbill.com/production/wild-rose-off-broadway-new-york-theatre-workshop-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48493",
       "price": {
-        "cheapest": 91,
+        "cheapest": 101,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7266868,
       "lng": -73.9899902,
@@ -4658,7 +4633,7 @@
         "cheapest": 52,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4678,11 +4653,11 @@
         "cheapest": 67,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
-        "biography",
-        "comedy"
+        "comedy",
+        "biography"
       ]
     },
     {
@@ -4700,7 +4675,7 @@
         "cheapest": 45,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4719,13 +4694,13 @@
         "cheapest": 81,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7842912,
       "lng": -73.9459685,
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -4744,7 +4719,7 @@
         "cheapest": 57,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "stars-on-stage"
@@ -4765,7 +4740,7 @@
         "cheapest": 53,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4784,7 +4759,7 @@
         "cheapest": 53,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4804,7 +4779,7 @@
         "cheapest": 62,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7571077,
       "lng": -73.9844244,
@@ -4827,13 +4802,13 @@
         "cheapest": 43,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7288428,
       "lng": -73.9861079,
       "tags": [
-        "crime-thriller-mystery",
-        "comedy"
+        "comedy",
+        "crime-thriller-mystery"
       ]
     },
     {
@@ -4851,14 +4826,14 @@
         "cheapest": 48,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7264507,
       "lng": -74.0043756,
       "tags": [
-        "contemporary",
+        "comedy",
         "drama",
-        "comedy"
+        "contemporary"
       ]
     },
     {
@@ -4866,7 +4841,7 @@
       "title": "KEVIN!!!!!",
       "venue": "SoHo Playhouse",
       "category": "off-broadway",
-      "status": "upcoming",
+      "status": "running",
       "genre": "play",
       "opening_date": "2026-12-05",
       "closing_date": "2027-01-03",
@@ -4876,13 +4851,13 @@
         "cheapest": 49,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7264507,
       "lng": -74.0043756,
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -4900,14 +4875,14 @@
         "cheapest": 48,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7264507,
       "lng": -74.0043756,
       "tags": [
-        "drama",
+        "comedy",
         "transfer",
-        "comedy"
+        "drama"
       ]
     },
     {
@@ -4925,7 +4900,7 @@
         "cheapest": 48,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7264507,
       "lng": -74.0043756,
@@ -4946,12 +4921,31 @@
         "cheapest": 46,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "drama",
         "classic"
       ]
+    },
+    {
+      "id": "the-grand-delusion-harvey-theater-at-bam-strong",
+      "title": "The Grand Delusion",
+      "venue": "Harvey Theater at BAM Strong",
+      "category": "off-broadway",
+      "status": "upcoming",
+      "genre": "play",
+      "opening_date": "2027-05-11",
+      "closing_date": "2027-06-06",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/5HMlLkMG7OgOey0JtyJ2DL/5d550f5ef88d98bb5cae8b9bd07ac0b1/27-1509800-WS-Grand-Delusion-TodayTix-480x720-1.jpg",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/48666",
+      "price": {
+        "cheapest": 36,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-05"
+      },
+      "tags": []
     },
     {
       "id": "unity-jazz-festival-jazz-at-lincoln-center-the-appel-room",
@@ -4968,7 +4962,7 @@
         "cheapest": 83,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -4987,7 +4981,7 @@
         "cheapest": 53,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -5006,7 +5000,7 @@
         "cheapest": 24,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.7464744,
       "lng": -73.9909462,
@@ -5027,7 +5021,7 @@
         "cheapest": 36,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": []
     },
@@ -5047,7 +5041,7 @@
         "cheapest": 77,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "lat": 40.6772304,
       "lng": -74.0157817,
@@ -5070,7 +5064,7 @@
         "cheapest": 53,
         "currency": "USD",
         "source": "todaytix",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-05"
       },
       "tags": [
         "family-kid-friendly"
