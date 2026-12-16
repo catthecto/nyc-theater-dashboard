@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T04:48:19.128428Z",
-    "show_count": 211,
+    "last_updated": "2026-12-16T19:57:17.218140Z",
+    "show_count": 217,
     "sources": [
       "todaytix",
       "playbill",
@@ -29,25 +29,25 @@
       },
       "review": {
         "score": 94,
-        "review_count": 27596,
+        "review_count": 27600,
         "adjectives": [
-          "Enchanting",
-          "Entertaining",
-          "Delightful",
           "Clever",
-          "Great singing"
+          "Delightful",
+          "Great singing",
+          "Enchanting",
+          "Entertaining"
         ]
       },
       "lat": 40.7623619,
       "lng": -73.9852044,
       "tags": [
-        "drama",
-        "must-see",
-        "film-tv",
-        "family-kid-friendly",
-        "award-winners",
+        "classic",
         "halloween",
-        "classic"
+        "family-kid-friendly",
+        "drama",
+        "film-tv",
+        "must-see",
+        "award-winners"
       ]
     },
     {
@@ -70,23 +70,23 @@
       },
       "review": {
         "score": 86,
-        "review_count": 9687,
+        "review_count": 9694,
         "adjectives": [
-          "Delightful",
           "Great singing",
           "Funny",
           "Entertaining",
+          "Delightful",
           "Clever"
         ]
       },
       "lat": 40.7612355,
       "lng": -73.9849903,
       "tags": [
-        "drama",
-        "stars-on-stage",
-        "award-winners",
         "classic",
-        "revival"
+        "drama",
+        "revival",
+        "award-winners",
+        "stars-on-stage"
       ]
     },
     {
@@ -102,30 +102,30 @@
       "playbill_url": "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/42",
       "price": {
-        "cheapest": 108,
+        "cheapest": 101,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
       },
       "review": {
         "score": 92,
-        "review_count": 15366,
+        "review_count": 15371,
         "adjectives": [
-          "Must see",
           "Great staging",
-          "Delightful",
           "Entertaining",
+          "Must see",
+          "Delightful",
           "Enchanting"
         ]
       },
       "lat": 40.758063,
       "lng": -73.9862053,
       "tags": [
-        "must-see",
-        "film-tv",
+        "classic",
         "family-kid-friendly",
-        "award-winners",
-        "classic"
+        "film-tv",
+        "must-see",
+        "award-winners"
       ]
     },
     {
@@ -141,28 +141,28 @@
       "playbill_url": "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/105",
       "price": {
-        "cheapest": 106,
+        "cheapest": 81,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
       },
       "review": {
         "score": 88,
-        "review_count": 9377,
+        "review_count": 9394,
         "adjectives": [
-          "Entertaining",
+          "Funny",
           "Delightful",
-          "Great staging",
+          "Entertaining",
           "Enchanting",
-          "Funny"
+          "Great staging"
         ]
       },
       "lat": 40.756,
       "lng": -73.9880631,
       "tags": [
+        "family-kid-friendly",
         "film-tv",
         "adventure",
-        "family-kid-friendly",
         "award-winners"
       ]
     },
@@ -186,22 +186,22 @@
       },
       "review": {
         "score": 91,
-        "review_count": 17903,
+        "review_count": 17917,
         "adjectives": [
           "Entertaining",
-          "Hilarious",
-          "Raunchy",
           "Funny",
-          "Clever"
+          "Hilarious",
+          "Clever",
+          "Raunchy"
         ]
       },
       "lat": 40.7611047,
       "lng": -73.9857404,
       "tags": [
-        "must-see",
-        "satire",
-        "award-winners",
         "comedy",
+        "satire",
+        "must-see",
+        "award-winners",
         "rush-available"
       ]
     },
@@ -225,23 +225,23 @@
       },
       "review": {
         "score": 96,
-        "review_count": 16441,
+        "review_count": 16444,
         "adjectives": [
-          "Clever",
-          "Ambitious",
           "Entertaining",
-          "Absorbing",
-          "Must see"
+          "Clever",
+          "Must see",
+          "Ambitious",
+          "Absorbing"
         ]
       },
       "lat": 40.7590309,
       "lng": -73.9867479,
       "tags": [
         "history",
+        "family-kid-friendly",
         "drama",
         "romance",
         "must-see",
-        "family-kid-friendly",
         "award-winners"
       ]
     },
@@ -258,7 +258,7 @@
       "image_url": "https://images.ctfassets.net/6pezt69ih962/5NXa4xaNau94Jz9QYifDKC/8f29fbfdc0953f57f4085574e547fb74/SG_TodayTixPoster_480x720.jpg",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/575",
       "price": {
-        "cheapest": 159,
+        "cheapest": 107,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
@@ -316,10 +316,10 @@
         "score": 86,
         "review_count": 517,
         "adjectives": [
-          "Funny",
           "Delightful",
-          "Entertaining",
           "Great acting",
+          "Funny",
+          "Entertaining",
           "Clever"
         ]
       },
@@ -371,8 +371,8 @@
       "lat": 40.7728705,
       "lng": -73.9847923,
       "tags": [
-        "drama",
-        "classic"
+        "classic",
+        "drama"
       ]
     },
     {
@@ -396,8 +396,8 @@
       "lat": 40.7728705,
       "lng": -73.9847923,
       "tags": [
-        "drama",
-        "classic"
+        "classic",
+        "drama"
       ]
     },
     {
@@ -421,10 +421,10 @@
       "lat": 40.7728705,
       "lng": -73.9847923,
       "tags": [
+        "classic",
         "history",
-        "drama",
         "biography",
-        "classic"
+        "drama"
       ]
     },
     {
@@ -471,18 +471,18 @@
         "score": 94,
         "review_count": 156,
         "adjectives": [
-          "Great acting",
+          "Entertaining",
           "Absorbing",
           "Great staging",
-          "Great singing",
-          "Entertaining"
+          "Great acting",
+          "Great singing"
         ]
       },
       "lat": 40.7728705,
       "lng": -73.9847923,
       "tags": [
-        "drama",
-        "classic"
+        "classic",
+        "drama"
       ]
     },
     {
@@ -506,18 +506,18 @@
         "score": 91,
         "review_count": 266,
         "adjectives": [
-          "Great singing",
-          "Enchanting",
-          "Delightful",
           "Entertaining",
-          "Absorbing"
+          "Absorbing",
+          "Enchanting",
+          "Great singing",
+          "Delightful"
         ]
       },
       "lat": 40.7728705,
       "lng": -73.9847923,
       "tags": [
-        "romance",
-        "classic"
+        "classic",
+        "romance"
       ]
     },
     {
@@ -541,20 +541,20 @@
         "score": 86,
         "review_count": 166,
         "adjectives": [
+          "Great singing",
           "Great staging",
           "Entertaining",
-          "Great singing",
-          "Delightful",
-          "Enchanting"
+          "Enchanting",
+          "Delightful"
         ]
       },
       "lat": 40.7728705,
       "lng": -73.9847923,
       "tags": [
-        "classical",
-        "adventure",
         "family-kid-friendly",
-        "holiday"
+        "holiday",
+        "classical",
+        "adventure"
       ]
     },
     {
@@ -578,19 +578,19 @@
         "score": 89,
         "review_count": 128,
         "adjectives": [
-          "Absorbing",
-          "Great singing",
-          "Great staging",
           "Entertaining",
-          "Delightful"
+          "Absorbing",
+          "Great staging",
+          "Delightful",
+          "Great singing"
         ]
       },
       "lat": 40.7728705,
       "lng": -73.9847923,
       "tags": [
+        "classic",
         "drama",
-        "romance",
-        "classic"
+        "romance"
       ]
     },
     {
@@ -614,13 +614,13 @@
       },
       "review": {
         "score": 83,
-        "review_count": 805,
+        "review_count": 807,
         "adjectives": [
-          "Entertaining",
-          "Absorbing",
+          "Clever",
           "Enchanting",
           "Delightful",
-          "Clever"
+          "Absorbing",
+          "Entertaining"
         ]
       },
       "lat": 40.7627588,
@@ -649,20 +649,20 @@
       },
       "review": {
         "score": 87,
-        "review_count": 4513,
+        "review_count": 4514,
         "adjectives": [
           "Hilarious",
-          "Delightful",
           "Clever",
           "Funny",
+          "Delightful",
           "Entertaining"
         ]
       },
       "lat": 40.7627588,
       "lng": -73.9875605,
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -685,11 +685,11 @@
         "score": 93,
         "review_count": 694,
         "adjectives": [
+          "Funny",
           "Entertaining",
           "Delightful",
-          "Great acting",
           "Clever",
-          "Funny"
+          "Great acting"
         ]
       },
       "lat": 40.7627588,
@@ -720,7 +720,7 @@
       },
       "review": {
         "score": 80,
-        "review_count": 154,
+        "review_count": 159,
         "adjectives": []
       },
       "lat": 40.7627588,
@@ -772,25 +772,25 @@
       },
       "review": {
         "score": 93,
-        "review_count": 13303,
+        "review_count": 13319,
         "adjectives": [
           "Great staging",
-          "Entertaining",
-          "Enchanting",
+          "Absorbing",
           "Clever",
-          "Absorbing"
+          "Entertaining",
+          "Enchanting"
         ]
       },
       "lat": 40.7567924,
       "lng": -73.9874615,
       "tags": [
+        "halloween",
+        "family-kid-friendly",
         "drama",
-        "stars-on-stage",
         "must-see",
         "adventure",
-        "family-kid-friendly",
         "award-winners",
-        "halloween"
+        "stars-on-stage"
       ]
     },
     {
@@ -803,7 +803,7 @@
       "opening_date": "2026-11-27",
       "closing_date": "2027-04-04",
       "description": "*Spring Awakening* is the Tony Award-winning rock musical about a group of teenagers exploring their sexuality in a repressive society.",
-      "image_url": "https://images.ctfassets.net/6pezt69ih962/53ywNth8ooNshwPyXYPG7r/b6ae2955d420c699715deaa9e2dcff54/SA_480x720.png",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/53ywNth8ooNshwPyXYPG7r/454245a9fe4d6aef0477b5451f18c7bf/SA_480x720.png",
       "playbill_url": "https://playbill.com/production/spring-awakening-off-broadway-studio-seaview-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/14428",
       "price": {
@@ -836,26 +836,26 @@
       },
       "review": {
         "score": 92,
-        "review_count": 8217,
+        "review_count": 8222,
         "adjectives": [
-          "Great staging",
           "Enchanting",
-          "Great singing",
           "Entertaining",
+          "Great staging",
+          "Great singing",
           "Absorbing"
         ]
       },
       "lat": 40.760681,
       "lng": -73.9855847,
       "tags": [
+        "halloween",
+        "family-kid-friendly",
         "drama",
-        "stars-on-stage",
+        "sci-fi-fantasy",
         "romance",
         "must-see",
-        "family-kid-friendly",
-        "sci-fi-fantasy",
         "award-winners",
-        "halloween"
+        "stars-on-stage"
       ]
     },
     {
@@ -881,17 +881,17 @@
         "score": 95,
         "review_count": 220,
         "adjectives": [
-          "Enchanting",
-          "Delightful",
           "Must see",
+          "Delightful",
           "Entertaining",
-          "Great acting"
+          "Great acting",
+          "Enchanting"
         ]
       },
       "tags": [
+        "classic",
         "family-kid-friendly",
-        "holiday",
-        "classic"
+        "holiday"
       ]
     },
     {
@@ -915,17 +915,17 @@
         "score": 95,
         "review_count": 352,
         "adjectives": [
-          "Delightful",
-          "Absorbing",
           "Funny",
-          "Entertaining",
-          "Great acting"
+          "Great acting",
+          "Absorbing",
+          "Delightful",
+          "Entertaining"
         ]
       },
       "tags": [
+        "comedy",
         "drama",
-        "adventure",
-        "comedy"
+        "adventure"
       ]
     },
     {
@@ -995,14 +995,14 @@
       "playbill_url": "https://playbill.com/production/much-ado-about-nothing-broadway-winter-garden-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/46347",
       "price": {
-        "cheapest": 85,
+        "cheapest": 93,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
       },
       "review": {
         "score": 90,
-        "review_count": 872,
+        "review_count": 885,
         "adjectives": []
       },
       "lat": 40.7616856,
@@ -1031,13 +1031,13 @@
       },
       "review": {
         "score": 89,
-        "review_count": 5477,
+        "review_count": 5482,
         "adjectives": [
-          "Clever",
           "Entertaining",
           "Funny",
-          "Delightful",
-          "Great singing"
+          "Great singing",
+          "Clever",
+          "Delightful"
         ]
       },
       "lat": 40.7599753,
@@ -1092,24 +1092,24 @@
       },
       "review": {
         "score": 93,
-        "review_count": 4955,
+        "review_count": 4957,
         "adjectives": [
-          "Entertaining",
           "Great staging",
           "Great acting",
-          "Great singing",
-          "Delightful"
+          "Entertaining",
+          "Delightful",
+          "Great singing"
         ]
       },
       "lat": 40.7630257,
       "lng": -73.9845198,
       "tags": [
-        "drama",
         "jukebox",
-        "must-see",
         "family-kid-friendly",
-        "award-winners",
-        "biography"
+        "biography",
+        "drama",
+        "must-see",
+        "award-winners"
       ]
     },
     {
@@ -1152,24 +1152,24 @@
       },
       "review": {
         "score": 93,
-        "review_count": 3794,
+        "review_count": 3797,
         "adjectives": [
-          "Clever",
-          "Delightful",
-          "Great singing",
           "Entertaining",
-          "Funny"
+          "Clever",
+          "Funny",
+          "Delightful",
+          "Great singing"
         ]
       },
       "lat": 40.759448,
       "lng": -73.9926202,
       "tags": [
-        "stars-on-stage",
-        "must-see",
-        "family-kid-friendly",
-        "award-winners",
         "comedy",
-        "revival"
+        "family-kid-friendly",
+        "must-see",
+        "revival",
+        "award-winners",
+        "stars-on-stage"
       ]
     },
     {
@@ -1193,24 +1193,24 @@
       },
       "review": {
         "score": 93,
-        "review_count": 12573,
+        "review_count": 12587,
         "adjectives": [
-          "Great singing",
-          "Entertaining",
+          "Delightful",
           "Clever",
+          "Great singing",
           "Enchanting",
-          "Delightful"
+          "Entertaining"
         ]
       },
       "lat": 40.7558962,
       "lng": -73.9849328,
       "tags": [
-        "drama",
-        "stars-on-stage",
         "jukebox",
+        "family-kid-friendly",
+        "drama",
         "romance",
         "must-see",
-        "family-kid-friendly",
+        "stars-on-stage",
         "rush-available"
       ]
     },
@@ -1258,13 +1258,13 @@
       },
       "review": {
         "score": 91,
-        "review_count": 517,
+        "review_count": 518,
         "adjectives": [
           "Absorbing",
           "Raunchy",
           "Enchanting",
-          "Delightful",
-          "Entertaining"
+          "Entertaining",
+          "Delightful"
         ]
       },
       "lat": 40.706153,
@@ -1317,11 +1317,11 @@
       },
       "review": {
         "score": 96,
-        "review_count": 6651,
+        "review_count": 6664,
         "adjectives": [
-          "Entertaining",
           "Great acting",
           "Delightful",
+          "Entertaining",
           "Great staging",
           "Great singing"
         ]
@@ -1377,13 +1377,13 @@
       },
       "review": {
         "score": 93,
-        "review_count": 5002,
+        "review_count": 5011,
         "adjectives": [
-          "Entertaining",
-          "Great singing",
+          "Absorbing",
           "Great acting",
           "Great staging",
-          "Absorbing"
+          "Entertaining",
+          "Great singing"
         ]
       },
       "lat": 40.7586082,
@@ -1414,24 +1414,24 @@
       },
       "review": {
         "score": 91,
-        "review_count": 5621,
+        "review_count": 5622,
         "adjectives": [
-          "Entertaining",
-          "Clever",
-          "Delightful",
           "Hilarious",
-          "Funny"
+          "Funny",
+          "Delightful",
+          "Clever",
+          "Entertaining"
         ]
       },
       "lat": 40.7578694,
       "lng": -73.9845006,
       "tags": [
+        "comedy",
         "history",
-        "stars-on-stage",
-        "must-see",
         "transfer",
+        "must-see",
         "award-winners",
-        "comedy"
+        "stars-on-stage"
       ]
     },
     {
@@ -1454,12 +1454,12 @@
       },
       "review": {
         "score": 90,
-        "review_count": 5896,
+        "review_count": 5900,
         "adjectives": [
-          "Delightful",
-          "Great singing",
           "Great acting",
           "Entertaining",
+          "Great singing",
+          "Delightful",
           "Enchanting"
         ]
       },
@@ -1467,10 +1467,10 @@
       "lng": -73.983355,
       "tags": [
         "drama",
-        "stars-on-stage",
         "romance",
         "must-see",
-        "award-winners"
+        "award-winners",
+        "stars-on-stage"
       ]
     },
     {
@@ -1493,23 +1493,23 @@
       },
       "review": {
         "score": 95,
-        "review_count": 6079,
+        "review_count": 6083,
         "adjectives": [
-          "Delightful",
-          "Absorbing",
           "Moving",
           "Great acting",
+          "Absorbing",
+          "Delightful",
           "Funny"
         ]
       },
       "lat": 40.756644,
       "lng": -73.9838007,
       "tags": [
-        "stars-on-stage",
+        "comedy",
         "contemporary",
         "romance",
         "award-winners",
-        "comedy"
+        "stars-on-stage"
       ]
     },
     {
@@ -1575,20 +1575,20 @@
       },
       "review": {
         "score": 86,
-        "review_count": 219,
+        "review_count": 222,
         "adjectives": [
           "Great singing",
-          "Great acting",
           "Entertaining",
-          "Enchanting",
-          "Delightful"
+          "Delightful",
+          "Great acting",
+          "Enchanting"
         ]
       },
       "lat": 40.6671417,
       "lng": -73.9905171,
       "tags": [
-        "family-kid-friendly",
-        "classic"
+        "classic",
+        "family-kid-friendly"
       ]
     },
     {
@@ -1611,8 +1611,8 @@
       "lat": 40.6671417,
       "lng": -73.9905171,
       "tags": [
-        "sci-fi-fantasy",
-        "comedy"
+        "comedy",
+        "sci-fi-fantasy"
       ]
     },
     {
@@ -1636,23 +1636,23 @@
       },
       "review": {
         "score": 93,
-        "review_count": 3800,
+        "review_count": 3808,
         "adjectives": [
           "Clever",
           "Exciting",
-          "Entertaining",
+          "Great acting",
           "Absorbing",
-          "Great acting"
+          "Entertaining"
         ]
       },
       "lat": 40.7589043,
       "lng": -73.9861848,
       "tags": [
+        "halloween",
         "drama",
-        "film-tv",
         "sci-fi-fantasy",
-        "award-winners",
-        "halloween"
+        "film-tv",
+        "award-winners"
       ]
     },
     {
@@ -1667,7 +1667,7 @@
       "image_url": "https://images.ctfassets.net/6pezt69ih962/0JEnNqFY5MeK9qRrRGWom/d5251f30b1e91059159bfb48d3baa24f/Poster_480_x_720.png",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48253",
       "price": {
-        "cheapest": 82,
+        "cheapest": 92,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
@@ -1696,22 +1696,22 @@
       },
       "review": {
         "score": 90,
-        "review_count": 4055,
+        "review_count": 4062,
         "adjectives": [
           "Entertaining",
-          "Great acting",
-          "Delightful",
           "Funny",
-          "Clever"
+          "Great acting",
+          "Clever",
+          "Delightful"
         ]
       },
       "lat": 40.7587046,
       "lng": -73.9879846,
       "tags": [
+        "comedy",
         "history",
         "family-kid-friendly",
-        "award-winners",
-        "comedy"
+        "award-winners"
       ]
     },
     {
@@ -1735,18 +1735,18 @@
       },
       "review": {
         "score": 95,
-        "review_count": 3251,
+        "review_count": 3252,
         "adjectives": [
-          "Charming",
-          "Great acting",
           "Delightful",
-          "Great singing",
-          "Entertaining"
+          "Great acting",
+          "Charming",
+          "Entertaining",
+          "Great singing"
         ]
       },
       "tags": [
-        "stars-on-stage",
         "jukebox",
+        "stars-on-stage",
         "rush-available"
       ]
     },
@@ -1770,20 +1770,20 @@
       },
       "review": {
         "score": 93,
-        "review_count": 7000,
+        "review_count": 7017,
         "adjectives": [
-          "Great singing",
           "Entertaining",
-          "Great staging",
+          "Must see",
           "Great acting",
-          "Must see"
+          "Great staging",
+          "Great singing"
         ]
       },
       "lat": 40.7589003,
       "lng": -73.9846166,
       "tags": [
-        "film-tv",
-        "halloween"
+        "halloween",
+        "film-tv"
       ]
     },
     {
@@ -1804,8 +1804,8 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -1826,8 +1826,8 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "family-kid-friendly",
-        "classic"
+        "classic",
+        "family-kid-friendly"
       ]
     },
     {
@@ -1848,8 +1848,8 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "family-kid-friendly",
-        "classic"
+        "classic",
+        "family-kid-friendly"
       ]
     },
     {
@@ -1870,8 +1870,8 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -1887,32 +1887,32 @@
       "playbill_url": "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/43905",
       "price": {
-        "cheapest": 66,
+        "cheapest": 99,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
       },
       "review": {
         "score": 93,
-        "review_count": 5075,
+        "review_count": 5078,
         "adjectives": [
-          "Great singing",
-          "Entertaining",
           "Great acting",
           "Funny",
-          "Delightful"
+          "Great singing",
+          "Delightful",
+          "Entertaining"
         ]
       },
       "lat": 40.7643461,
       "lng": -73.9837786,
       "tags": [
-        "stars-on-stage",
         "horror",
-        "film-tv",
-        "sci-fi-fantasy",
-        "halloween",
         "comedy",
-        "revival"
+        "halloween",
+        "sci-fi-fantasy",
+        "film-tv",
+        "revival",
+        "stars-on-stage"
       ]
     },
     {
@@ -1935,17 +1935,17 @@
         "score": 88,
         "review_count": 1531,
         "adjectives": [
-          "Entertaining",
+          "Funny",
           "Delightful",
           "Hilarious",
-          "Funny",
-          "Clever"
+          "Clever",
+          "Entertaining"
         ]
       },
       "tags": [
-        "romance",
+        "comedy",
         "satire",
-        "comedy"
+        "romance"
       ]
     },
     {
@@ -1961,21 +1961,21 @@
       "playbill_url": "https://playbill.com/production/wanted-broadway-james-earl-jones-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/44366",
       "price": {
-        "cheapest": 63,
+        "cheapest": 53,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
       },
       "review": {
         "score": 90,
-        "review_count": 1143,
+        "review_count": 1154,
         "adjectives": []
       },
       "lat": 40.7591035,
       "lng": -73.9830898,
       "tags": [
-        "stars-on-stage",
-        "family-kid-friendly"
+        "family-kid-friendly",
+        "stars-on-stage"
       ]
     },
     {
@@ -1996,12 +1996,12 @@
         "as_of": "2026-12-16"
       },
       "review": {
-        "score": 95,
-        "review_count": 982,
+        "score": 96,
+        "review_count": 983,
         "adjectives": [
           "Clever",
-          "Must see",
           "Entertaining",
+          "Must see",
           "Great staging",
           "Enchanting"
         ]
@@ -2025,7 +2025,7 @@
       "genre": "musical",
       "opening_date": "2026-04-04",
       "description": "*Schmigadoon!* is a musical comedy based on the hit TV show that spoofs Broadway's Golden Age.",
-      "image_url": "https://images.ctfassets.net/6pezt69ih962/2rGixUHxqdlGYAzrVOsuvf/8aa820e33b3888a0d6c17669100f051f/SMGD-PostTonys-TodaytixAssets-480x720-v2__1_.png",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/2rGixUHxqdlGYAzrVOsuvf/07a83c7610f0e4d420ea0e2352ce4de6/SMGD-Todaytix-BannerUpdates-480x720.jpg",
       "playbill_url": "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/45429",
       "price": {
@@ -2036,20 +2036,20 @@
       },
       "review": {
         "score": 91,
-        "review_count": 3888,
+        "review_count": 3893,
         "adjectives": [
-          "Great singing",
           "Great staging",
+          "Great singing",
           "Funny",
-          "Delightful",
-          "Entertaining"
+          "Entertaining",
+          "Delightful"
         ]
       },
       "lat": 40.7554837,
       "lng": -73.9883023,
       "tags": [
-        "film-tv",
-        "comedy"
+        "comedy",
+        "film-tv"
       ]
     },
     {
@@ -2084,9 +2084,10 @@
       "lat": 40.7603807,
       "lng": -73.9867276,
       "tags": [
+        "classic",
         "drama",
         "stars-on-stage",
-        "classic"
+        "rush-available"
       ]
     },
     {
@@ -2108,9 +2109,9 @@
         "as_of": "2026-12-16"
       },
       "tags": [
+        "comedy",
         "contemporary",
-        "romance",
-        "comedy"
+        "romance"
       ]
     },
     {
@@ -2157,7 +2158,7 @@
       "playbill_url": "https://playbill.com/production/imitation-of-life-off-broadway-the-shed-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/46309",
       "price": {
-        "cheapest": 84,
+        "cheapest": 89,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
@@ -2189,12 +2190,12 @@
       },
       "review": {
         "score": 93,
-        "review_count": 299,
+        "review_count": 310,
         "adjectives": []
       },
       "tags": [
-        "stars-on-stage",
-        "revival"
+        "revival",
+        "stars-on-stage"
       ]
     },
     {
@@ -2220,19 +2221,19 @@
         "score": 94,
         "review_count": 1121,
         "adjectives": [
-          "Delightful",
           "Funny",
-          "Entertaining",
           "Great acting",
-          "Great singing"
+          "Great singing",
+          "Entertaining",
+          "Delightful"
         ]
       },
       "lat": 40.7554936,
       "lng": -73.9812059,
       "tags": [
-        "romance",
-        "satire",
         "comedy",
+        "satire",
+        "romance",
         "rush-available"
       ]
     },
@@ -2256,7 +2257,7 @@
       },
       "review": {
         "score": 93,
-        "review_count": 576,
+        "review_count": 582,
         "adjectives": []
       },
       "lat": 40.7588721,
@@ -2307,7 +2308,7 @@
       },
       "review": {
         "score": 97,
-        "review_count": 1107,
+        "review_count": 1120,
         "adjectives": []
       },
       "lat": 40.7591227,
@@ -2334,9 +2335,9 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "drama",
+        "comedy",
         "contemporary",
-        "comedy"
+        "drama"
       ]
     },
     {
@@ -2359,9 +2360,9 @@
         "as_of": "2026-12-16"
       },
       "tags": [
+        "comedy",
         "contemporary",
         "satire",
-        "comedy",
         "rush-available"
       ]
     },
@@ -2410,10 +2411,10 @@
         "score": 90,
         "review_count": 125,
         "adjectives": [
-          "Entertaining",
-          "Enchanting",
-          "Delightful",
           "Great staging",
+          "Delightful",
+          "Enchanting",
+          "Entertaining",
           "Clever"
         ]
       },
@@ -2441,9 +2442,36 @@
         "as_of": "2026-12-16"
       },
       "tags": [
+        "classic",
         "history",
-        "drama",
-        "classic"
+        "drama"
+      ]
+    },
+    {
+      "id": "the-curious-case-of-benjamin-button-the-public-theater",
+      "title": "The Curious Case of Benjamin Button",
+      "venue": "The Public Theater",
+      "category": "off-broadway",
+      "status": "running",
+      "genre": "musical",
+      "opening_date": "2026-10-08",
+      "closing_date": "2026-12-20",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/3dbLDtCIXlsVwux8fN7Clx/73a579fc53686a2a883141695ec6e323/2627Public_BB_key_todaytix_V1_480x720.png",
+      "playbill_url": "https://playbill.com/production/the-curious-case-of-benjamin-button-off-broadway-public-theater-newman-theater-2026",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/46894",
+      "price": {
+        "cheapest": 149,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-16"
+      },
+      "review": {
+        "score": 87,
+        "review_count": 243,
+        "adjectives": []
+      },
+      "tags": [
+        "rush-available"
       ]
     },
     {
@@ -2467,8 +2495,8 @@
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -2517,8 +2545,8 @@
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "drama",
-        "contemporary"
+        "contemporary",
+        "drama"
       ]
     },
     {
@@ -2541,8 +2569,8 @@
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "history",
-        "classic"
+        "classic",
+        "history"
       ]
     },
     {
@@ -2565,8 +2593,8 @@
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "contemporary",
-        "classic"
+        "classic",
+        "contemporary"
       ]
     },
     {
@@ -2589,8 +2617,8 @@
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "contemporary",
-        "classic"
+        "classic",
+        "contemporary"
       ]
     },
     {
@@ -2613,8 +2641,8 @@
       "lat": 40.7639353,
       "lng": -73.9794602,
       "tags": [
-        "satire",
-        "comedy"
+        "comedy",
+        "satire"
       ]
     },
     {
@@ -2638,14 +2666,14 @@
       },
       "review": {
         "score": 91,
-        "review_count": 4167,
+        "review_count": 4194,
         "adjectives": []
       },
       "lat": 40.763373,
       "lng": -73.9841934,
       "tags": [
-        "film-tv",
         "halloween",
+        "film-tv",
         "crime-thriller-mystery",
         "rush-available"
       ]
@@ -2692,9 +2720,9 @@
       "lat": 40.7327227,
       "lng": -73.9882473,
       "tags": [
-        "drama",
         "comedy",
-        "classic"
+        "classic",
+        "drama"
       ]
     },
     {
@@ -2717,12 +2745,62 @@
       "lat": 40.7327227,
       "lng": -73.9882473,
       "tags": [
+        "classic",
         "history",
         "contemporary",
         "romance",
         "adventure",
-        "classic",
         "rush-available"
+      ]
+    },
+    {
+      "id": "other-desert-cities-hudson-theatre",
+      "title": "Other Desert Cities",
+      "venue": "Hudson Theatre",
+      "category": "broadway",
+      "status": "running",
+      "genre": "play",
+      "opening_date": "2026-09-29",
+      "closing_date": "2027-01-17",
+      "description": "*Other Desert Cities* is about a political family, their secrets, and the daughter's memoir that threatens to ruin a legacy.",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/7I4NB2s0oyxeAy5uDzKFc3/7845589a320bc33c477d1b66b387b1d0/ODC-ThirdPartyAssets-TodayTix_480x720.jpg",
+      "playbill_url": "https://playbill.com/production/other-desert-cities-broadway-hudson-theatre-2026",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/47066",
+      "price": {
+        "cheapest": 201,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-16"
+      },
+      "lat": 40.7571077,
+      "lng": -73.9844244,
+      "tags": [
+        "stars-on-stage",
+        "rush-available"
+      ]
+    },
+    {
+      "id": "birthright-hudson-theatre",
+      "title": "Birthright",
+      "venue": "Hudson Theatre",
+      "category": "broadway",
+      "status": "upcoming",
+      "genre": "play",
+      "opening_date": "2027-02-23",
+      "closing_date": "2027-07-11",
+      "description": "*Birthright* on Broadway is a new play about six Jewish friends whose journey into adulthood — both individually and together, with all its ups and downs — collides with a socially and politically changing world.",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/2WqInan4rdvrLioaOSDNXf/17f862d501cab372d2ad8f912770079a/birthright-480x720.png",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/48600",
+      "price": {
+        "cheapest": 62,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-16"
+      },
+      "lat": 40.7571077,
+      "lng": -73.9844244,
+      "tags": [
+        "transfer"
       ]
     },
     {
@@ -2745,6 +2823,60 @@
       "tags": []
     },
     {
+      "id": "hole-playwrights-horizons",
+      "title": "Hole!",
+      "venue": "Playwrights Horizons",
+      "category": "off-broadway",
+      "status": "running",
+      "genre": "musical",
+      "opening_date": "2026-11-24",
+      "closing_date": "2027-01-10",
+      "description": "*Hole!* is a raunchy musical about a Nebraska cult, butt plugs, and two best friends who begin a holy mission.",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/3sXHUY9a6gvRXi9TS792vf/0e67651ce3e10267f25fbf8d82bf389e/HOLE_TodayTix_480_x_720__Poster_.jpg",
+      "playbill_url": "https://playbill.com/production/hole-off-broadway-playwrights-horizons-peter-jay-sharp-theater-2026",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/47083",
+      "price": {
+        "cheapest": 127,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-16"
+      },
+      "lat": 40.7586397,
+      "lng": -73.9936128,
+      "tags": [
+        "comedy",
+        "contemporary",
+        "rush-available"
+      ]
+    },
+    {
+      "id": "degenerates-playwrights-horizons",
+      "title": "Degenerates",
+      "venue": "Playwrights Horizons",
+      "category": "off-broadway",
+      "status": "running",
+      "genre": "play",
+      "opening_date": "2026-12-15",
+      "closing_date": "2027-01-24",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/7lF3ochiL4Ff3VCwmn82pn/01c5430b3959a64fce3c58d573e0ad3b/DEGENERATES_TodayTix_480_x_720__Poster_.jpg",
+      "playbill_url": "https://playbill.com/production/degenerates-off-broadway-playwrights-horizons-the-judith-o-rubin-theater-2026",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/48496",
+      "price": {
+        "cheapest": 47,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-16"
+      },
+      "lat": 40.7586397,
+      "lng": -73.9936128,
+      "tags": [
+        "comedy",
+        "contemporary",
+        "drama",
+        "rush-available"
+      ]
+    },
+    {
       "id": "the-fantasticks-hayes-theater",
       "title": "The Fantasticks",
       "venue": "Hayes Theater",
@@ -2765,16 +2897,16 @@
       },
       "review": {
         "score": 82,
-        "review_count": 848,
+        "review_count": 852,
         "adjectives": []
       },
       "lat": 40.7578513,
       "lng": -73.9878417,
       "tags": [
-        "romance",
-        "award-winners",
         "classic",
-        "revival"
+        "romance",
+        "revival",
+        "award-winners"
       ]
     },
     {
@@ -2798,9 +2930,9 @@
       "lat": 40.7578513,
       "lng": -73.9878417,
       "tags": [
-        "drama",
+        "comedy",
         "contemporary",
-        "comedy"
+        "drama"
       ]
     },
     {
@@ -2844,10 +2976,10 @@
       "lat": 40.7293012,
       "lng": -73.992186,
       "tags": [
-        "drama",
+        "comedy",
         "contemporary",
-        "romance",
-        "comedy"
+        "drama",
+        "romance"
       ]
     },
     {
@@ -2940,15 +3072,15 @@
       },
       "review": {
         "score": 89,
-        "review_count": 514,
+        "review_count": 522,
         "adjectives": []
       },
       "lat": 40.7592532,
       "lng": -73.9892108,
       "tags": [
-        "film-tv",
-        "family-kid-friendly",
         "halloween",
+        "family-kid-friendly",
+        "film-tv",
         "rush-available"
       ]
     },
@@ -2973,7 +3105,7 @@
       },
       "review": {
         "score": 83,
-        "review_count": 575,
+        "review_count": 578,
         "adjectives": []
       },
       "lat": 40.7333618,
@@ -3022,14 +3154,14 @@
       "playbill_url": "https://playbill.com/production/midnight-off-broadway-daryl-roth-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/47251",
       "price": {
-        "cheapest": 95,
+        "cheapest": 85,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
       },
       "review": {
         "score": 89,
-        "review_count": 775,
+        "review_count": 781,
         "adjectives": []
       },
       "lat": 40.7352914,
@@ -3081,8 +3213,9 @@
         "as_of": "2026-12-16"
       },
       "tags": [
+        "comedy",
         "drama",
-        "comedy"
+        "rush-available"
       ]
     },
     {
@@ -3106,16 +3239,16 @@
       },
       "review": {
         "score": 90,
-        "review_count": 377,
+        "review_count": 379,
         "adjectives": []
       },
       "tags": [
+        "classic",
         "drama",
-        "stars-on-stage",
         "film-tv",
         "crime-thriller-mystery",
-        "classic",
-        "revival"
+        "revival",
+        "stars-on-stage"
       ]
     },
     {
@@ -3187,8 +3320,8 @@
       "lat": 40.7036434,
       "lng": -73.992813,
       "tags": [
-        "drama",
-        "biography"
+        "biography",
+        "drama"
       ]
     },
     {
@@ -3308,14 +3441,14 @@
         "as_of": "2026-12-16"
       },
       "review": {
-        "score": 82,
-        "review_count": 535,
+        "score": 83,
+        "review_count": 541,
         "adjectives": [
-          "Thought-provoking",
-          "Confusing",
-          "Absorbing",
+          "Ambitious",
           "Great acting",
-          "Ambitious"
+          "Confusing",
+          "Thought-provoking",
+          "Absorbing"
         ]
       },
       "tags": [
@@ -3342,9 +3475,9 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "contemporary",
+        "comedy",
         "biography",
-        "comedy"
+        "contemporary"
       ]
     },
     {
@@ -3361,7 +3494,7 @@
       "playbill_url": "https://playbill.com/production/slam-frank-off-broadway-orpheum-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/47340",
       "price": {
-        "cheapest": 72,
+        "cheapest": 92,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
@@ -3369,10 +3502,10 @@
       "lat": 40.7281864,
       "lng": -73.9874823,
       "tags": [
+        "comedy",
         "history",
         "contemporary",
         "satire",
-        "comedy",
         "rush-available"
       ]
     },
@@ -3662,7 +3795,7 @@
       },
       "review": {
         "score": 91,
-        "review_count": 651,
+        "review_count": 657,
         "adjectives": []
       },
       "lat": 40.7601222,
@@ -3699,19 +3832,19 @@
       "status": "running",
       "genre": "play",
       "opening_date": "2026-10-22",
-      "closing_date": "2027-02-14",
+      "closing_date": "2027-01-10",
       "image_url": "https://images.ctfassets.net/6pezt69ih962/1JcClEUEUJ8mTOgZdnHIYc/065f91cea1f135090c245cb818fc6b09/DS_11-19_PostOpen-TodayTix_Statics_480x720_1280.jpg",
       "playbill_url": "https://playbill.com/production/downstate-broadway-booth-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/47978",
       "price": {
-        "cheapest": 97,
+        "cheapest": 128,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
       },
       "review": {
-        "score": 92,
-        "review_count": 955,
+        "score": 93,
+        "review_count": 968,
         "adjectives": []
       },
       "lat": 40.758373,
@@ -3801,14 +3934,14 @@
       "playbill_url": "https://playbill.com/production/rope-off-broadway-the-new-group-theatre-at-st-clements-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48041",
       "price": {
-        "cheapest": 174,
+        "cheapest": 194,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
       },
       "review": {
         "score": 83,
-        "review_count": 229,
+        "review_count": 230,
         "adjectives": []
       },
       "tags": [
@@ -4047,10 +4180,10 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "drama",
-        "contemporary",
+        "comedy",
         "biography",
-        "comedy"
+        "contemporary",
+        "drama"
       ]
     },
     {
@@ -4067,23 +4200,23 @@
       "playbill_url": "https://playbill.com/production/its-a-wonderful-life-a-live-radio-play-broadway-broadhurst-theatre-2026",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48284",
       "price": {
-        "cheapest": 72,
+        "cheapest": 86,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
       },
       "review": {
         "score": 90,
-        "review_count": 517,
+        "review_count": 530,
         "adjectives": []
       },
       "lat": 40.7582686,
       "lng": -73.9876171,
       "tags": [
-        "stars-on-stage",
-        "film-tv",
         "family-kid-friendly",
-        "holiday"
+        "holiday",
+        "film-tv",
+        "stars-on-stage"
       ]
     },
     {
@@ -4151,9 +4284,9 @@
       "lat": 40.7633055,
       "lng": -73.9704554,
       "tags": [
-        "drama",
-        "contemporary",
         "comedy",
+        "contemporary",
+        "drama",
         "rush-available"
       ]
     },
@@ -4177,9 +4310,9 @@
       "lat": 40.7633055,
       "lng": -73.9704554,
       "tags": [
+        "comedy",
         "history",
-        "drama",
-        "comedy"
+        "drama"
       ]
     },
     {
@@ -4202,8 +4335,8 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "crime-thriller-mystery",
         "comedy",
+        "crime-thriller-mystery",
         "rush-available"
       ]
     },
@@ -4241,6 +4374,29 @@
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48436",
       "price": {
         "cheapest": 34,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-16"
+      },
+      "lat": 40.7565319,
+      "lng": -73.9874728,
+      "tags": [
+        "family-kid-friendly"
+      ]
+    },
+    {
+      "id": "the-sorcerers-apprentice-new-victory-theatre",
+      "title": "The Sorcerer's Apprentice",
+      "venue": "New Victory Theatre",
+      "category": "off-broadway",
+      "status": "upcoming",
+      "genre": "play",
+      "opening_date": "2027-01-15",
+      "closing_date": "2027-01-24",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/1FUVFOMIPuBPpoTRdglV58/4dd370d34c52ece9f5761adfd7827224/2627-The-Sorcerers-Apprentice-TodayTix-480X720.jpg",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/48849",
+      "price": {
+        "cheapest": 29,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
@@ -4292,11 +4448,11 @@
       "lat": 40.7405316,
       "lng": -73.9847625,
       "tags": [
-        "contemporary",
+        "comedy",
         "transfer",
-        "satire",
         "biography",
-        "comedy"
+        "contemporary",
+        "satire"
       ]
     },
     {
@@ -4341,33 +4497,6 @@
       "tags": []
     },
     {
-      "id": "degenerates-playwrights-horizons",
-      "title": "Degenerates",
-      "venue": "Playwrights Horizons",
-      "category": "off-broadway",
-      "status": "running",
-      "genre": "play",
-      "opening_date": "2026-12-15",
-      "closing_date": "2027-01-24",
-      "image_url": "https://images.ctfassets.net/6pezt69ih962/7lF3ochiL4Ff3VCwmn82pn/01c5430b3959a64fce3c58d573e0ad3b/DEGENERATES_TodayTix_480_x_720__Poster_.jpg",
-      "playbill_url": "https://playbill.com/production/degenerates-off-broadway-playwrights-horizons-the-judith-o-rubin-theater-2026",
-      "todaytix_url": "https://www.todaytix.com/nyc/shows/48496",
-      "price": {
-        "cheapest": 47,
-        "currency": "USD",
-        "source": "todaytix",
-        "as_of": "2026-12-16"
-      },
-      "lat": 40.7586397,
-      "lng": -73.9936128,
-      "tags": [
-        "drama",
-        "contemporary",
-        "comedy",
-        "rush-available"
-      ]
-    },
-    {
       "id": "water-for-elephants-state-theatre-new-jersey",
       "title": "Water for Elephants",
       "venue": "State Theatre New Jersey",
@@ -4380,6 +4509,63 @@
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48498",
       "price": {
         "cheapest": 52,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-16"
+      },
+      "tags": []
+    },
+    {
+      "id": "the-wiz-state-theatre-new-jersey",
+      "title": "The Wiz",
+      "venue": "State Theatre New Jersey",
+      "category": "off-broadway",
+      "status": "upcoming",
+      "genre": "musical",
+      "opening_date": "2027-03-06",
+      "closing_date": "2027-03-07",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/5bqzeqNuVUbBmiDPbsKHje/d89d6af00cb40571b9e22559c9520602/Wiz-Poster-480x720.jpg",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/48807",
+      "price": {
+        "cheapest": 52,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-16"
+      },
+      "tags": []
+    },
+    {
+      "id": "shucked-state-theatre-new-jersey",
+      "title": "Shucked",
+      "venue": "State Theatre New Jersey",
+      "category": "off-broadway",
+      "status": "upcoming",
+      "genre": "musical",
+      "opening_date": "2027-06-04",
+      "closing_date": "2027-06-06",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/VV64w4f2goPqkaHXYY0Tl/02d4fb121ce4b7df5a70972a79417ca7/Shucked-Poster-480x720.jpg",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/48826",
+      "price": {
+        "cheapest": 52,
+        "currency": "USD",
+        "source": "todaytix",
+        "as_of": "2026-12-16"
+      },
+      "tags": []
+    },
+    {
+      "id": "a-beautiful-noise-state-theatre-new-jersey",
+      "title": "A Beautiful Noise",
+      "venue": "State Theatre New Jersey",
+      "category": "off-broadway",
+      "status": "upcoming",
+      "genre": "musical",
+      "opening_date": "2027-03-19",
+      "closing_date": "2027-03-21",
+      "image_url": "https://images.ctfassets.net/6pezt69ih962/1sBqZ5P2LbAzqM37RNUXO6/958f120ae18b66c095953d178285c717/BeautifulNoise-Poster-480x720.jpg",
+      "todaytix_url": "https://www.todaytix.com/nyc/shows/48827",
+      "price": {
+        "cheapest": 62,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
@@ -4405,8 +4591,8 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "biography",
-        "comedy"
+        "comedy",
+        "biography"
       ]
     },
     {
@@ -4448,8 +4634,8 @@
       "lat": 40.7842912,
       "lng": -73.9459685,
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -4492,9 +4678,9 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "contemporary",
+        "comedy",
         "biography",
-        "comedy"
+        "contemporary"
       ]
     },
     {
@@ -4515,10 +4701,10 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "drama",
+        "comedy",
         "family-kid-friendly",
-        "holiday",
-        "comedy"
+        "drama",
+        "holiday"
       ]
     },
     {
@@ -4560,30 +4746,6 @@
       "tags": []
     },
     {
-      "id": "birthright-hudson-theatre",
-      "title": "Birthright",
-      "venue": "Hudson Theatre",
-      "category": "broadway",
-      "status": "upcoming",
-      "genre": "play",
-      "opening_date": "2027-02-23",
-      "closing_date": "2027-07-11",
-      "description": "*Birthright* on Broadway is a new play about six Jewish friends whose journey into adulthood — both individually and together, with all its ups and downs — collides with a socially and politically changing world.",
-      "image_url": "https://images.ctfassets.net/6pezt69ih962/2WqInan4rdvrLioaOSDNXf/17f862d501cab372d2ad8f912770079a/birthright-480x720.png",
-      "todaytix_url": "https://www.todaytix.com/nyc/shows/48600",
-      "price": {
-        "cheapest": 62,
-        "currency": "USD",
-        "source": "todaytix",
-        "as_of": "2026-12-16"
-      },
-      "lat": 40.7571077,
-      "lng": -73.9844244,
-      "tags": [
-        "transfer"
-      ]
-    },
-    {
       "id": "ally-east-village-basement",
       "title": "Ally",
       "venue": "East Village Basement",
@@ -4603,8 +4765,8 @@
       "lat": 40.7288428,
       "lng": -73.9861079,
       "tags": [
-        "crime-thriller-mystery",
-        "comedy"
+        "comedy",
+        "crime-thriller-mystery"
       ]
     },
     {
@@ -4627,8 +4789,8 @@
       "lat": 40.7288428,
       "lng": -73.9861079,
       "tags": [
-        "contemporary",
-        "comedy"
+        "comedy",
+        "contemporary"
       ]
     },
     {
@@ -4651,9 +4813,9 @@
       "lat": 40.7264507,
       "lng": -74.0043756,
       "tags": [
-        "drama",
+        "comedy",
         "contemporary",
-        "comedy"
+        "drama"
       ]
     },
     {
@@ -4676,8 +4838,8 @@
       "lat": 40.7264507,
       "lng": -74.0043756,
       "tags": [
-        "family-kid-friendly",
-        "comedy"
+        "comedy",
+        "family-kid-friendly"
       ]
     },
     {
@@ -4700,9 +4862,9 @@
       "lat": 40.7264507,
       "lng": -74.0043756,
       "tags": [
-        "drama",
+        "comedy",
         "transfer",
-        "comedy"
+        "drama"
       ]
     },
     {
@@ -4744,10 +4906,10 @@
         "as_of": "2026-12-16"
       },
       "tags": [
+        "classic",
         "history",
-        "drama",
         "contemporary",
-        "classic"
+        "drama"
       ]
     },
     {
@@ -4768,8 +4930,8 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "drama",
         "classic",
+        "drama",
         "rush-available"
       ]
     },
@@ -5034,9 +5196,9 @@
         "as_of": "2026-12-16"
       },
       "tags": [
-        "history",
         "comedy",
         "classic",
+        "history",
         "revival"
       ]
     },
@@ -5052,7 +5214,7 @@
       "image_url": "https://images.ctfassets.net/6pezt69ih962/ZzWN6Qdf8wkGGx2AX3wKZ/1c79f152828ddf918fd330552a4abf13/480x720-TodayTix-Poster_Image-2P4H.jpg",
       "todaytix_url": "https://www.todaytix.com/nyc/shows/48784",
       "price": {
-        "cheapest": 43,
+        "cheapest": 68,
         "currency": "USD",
         "source": "todaytix",
         "as_of": "2026-12-16"
@@ -5081,18 +5243,76 @@
       "tags": []
     },
     {
-      "id": "all-my-sons-booth-theatre",
-      "title": "All My Sons",
-      "venue": "Booth Theatre",
-      "category": "broadway",
+      "id": "rusalka-the-space-at-irondale",
+      "title": "Rusalka",
+      "venue": "The Space at Irondale",
+      "category": "off-broadway",
       "status": "upcoming",
       "genre": "play",
-      "opening_date": "2027-04-13",
-      "closing_date": "2027-06-27",
-      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/11/augustwilson_allmysons_hero_3000x1687.webp?w=640",
-      "ticket_url": "https://us.atgtickets.com/events/all-my-sons/august-wilson-theatre/calendar/2027-03-30?utm_provider=ATG",
-      "lat": 40.758373,
-      "lng": -73.9870903,
+      "opening_date": "2027-02-16",
+      "closing_date": "2027-02-28",
+      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/Screenshot-2026-12-16-at-4.05.21-PM.png?w=640",
+      "ticket_url": "https://www.universe.com/events/heartbeat-operas-rusalka-tickets-N9ZQMY?utm_provider=Other",
+      "tags": []
+    },
+    {
+      "id": "the-stand-in-wp-theater",
+      "title": "The Stand In",
+      "venue": "WP Theater",
+      "category": "off-broadway",
+      "status": "upcoming",
+      "genre": "play",
+      "opening_date": "2027-01-30",
+      "closing_date": "2027-02-28",
+      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/showimage23512.png?w=460",
+      "ticket_url": "https://wptheater.org/tickets/?utm_provider=Other",
+      "lat": 40.7818403,
+      "lng": -73.9807136,
+      "tags": []
+    },
+    {
+      "id": "fire-in-the-new-world-theatre-row",
+      "title": "Fire in the New World",
+      "venue": "Theatre Row",
+      "category": "off-broadway",
+      "status": "upcoming",
+      "genre": "asian theater",
+      "opening_date": "2027-02-02",
+      "closing_date": "2027-02-28",
+      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/images-1-1.jpeg?w=640",
+      "ticket_url": "https://theatrerow.ludus.com/show_page.php?show_id=200552160&utm_provider=Other",
+      "lat": 40.7585537,
+      "lng": -73.9933987,
+      "tags": []
+    },
+    {
+      "id": "honor-an-artist-lecture-polonsky-shakespeare-center",
+      "title": "HONOR, AN ARTIST LECTURE",
+      "venue": "Polonsky Shakespeare Center",
+      "category": "off-broadway",
+      "status": "upcoming",
+      "genre": "play",
+      "opening_date": "2027-01-13",
+      "closing_date": "2027-01-31",
+      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/images_6b303c.jpeg?w=640",
+      "ticket_url": "https://tfana.org/events/honor-an-artist-lecture-2027-01-13-730-pm?utm_provider=Other",
+      "lat": 40.6874552,
+      "lng": -73.97859,
+      "tags": []
+    },
+    {
+      "id": "time-passes-for-ellen-brody-public-theater",
+      "title": "TIME PASSES (FOR ELLEN BRODY)",
+      "venue": "Public Theater",
+      "category": "off-broadway",
+      "status": "upcoming",
+      "genre": "play",
+      "opening_date": "2027-01-06",
+      "closing_date": "2027-01-15",
+      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/time-passes-360x260-1.png?w=360",
+      "ticket_url": "https://publictheater.org/productions/season/2627/utr/time-passes-for-ellen-brody/?utm_provider=Other#CTA-jumpto",
+      "lat": 40.7289291,
+      "lng": -73.9918047,
       "tags": []
     },
     {
@@ -5125,87 +5345,18 @@
       "tags": []
     },
     {
-      "id": "unknown-caller-public-theater",
-      "title": "Unknown Caller",
-      "venue": "Public Theater",
-      "category": "off-broadway",
+      "id": "deliadelia-the-flat-chested-witch-bushwick-starr",
+      "title": "DeliaDelia! The Flat-Chested Witch",
+      "venue": "Bushwick Starr",
+      "category": "off-off-broadway",
       "status": "upcoming",
       "genre": "play",
-      "opening_date": "2027-05-18",
-      "closing_date": "2027-06-27",
-      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/2627public_unknown_keyart_v1_360x260_1.jpg?w=640",
-      "ticket_url": "https://publictheater.org/productions/season/ptp/unknown-caller/?utm_provider=Other",
-      "lat": 40.7289291,
-      "lng": -73.9918047,
-      "tags": []
-    },
-    {
-      "id": "the-surge-public-theater",
-      "title": "The Surge",
-      "venue": "Public Theater",
-      "category": "off-broadway",
-      "status": "upcoming",
-      "genre": "play",
-      "opening_date": "2027-02-13",
-      "closing_date": "2027-03-07",
-      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/2627public_surge_webanntemp_v1_360.jpg?w=360",
-      "ticket_url": "https://publictheater.org/productions/season/2627/the-surge/?utm_provider=Other#CTA-jumpto",
-      "lat": 40.7289291,
-      "lng": -73.9918047,
-      "tags": []
-    },
-    {
-      "id": "travesty-daryl-roth-theatre",
-      "title": "Travesty",
-      "venue": "Daryl Roth Theatre",
-      "category": "off-broadway",
-      "status": "upcoming",
-      "genre": "drag",
-      "opening_date": "2027-02-23",
-      "closing_date": "2027-03-21",
-      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/showimage23681.png?w=460",
-      "ticket_url": "https://www.telecharge.com/travesty-tickets?AID=AFF000009000",
-      "lat": 40.7352914,
-      "lng": -73.9894585,
-      "tags": []
-    },
-    {
-      "id": "jason-graae-its-a-graae-night-for-singing-54-below",
-      "title": "Jason Graae: It’s a Graae Night For Singing!",
-      "venue": "54 Below",
-      "category": "off-broadway",
-      "status": "upcoming",
-      "genre": "cabaret",
-      "opening_date": "2026-12-29",
-      "closing_date": "2026-12-29",
-      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/Jason-Graae_-Its-a-Graae-Night-for-Singing122926-0cdd2fa9bdd5e8316add4316ae9ff27c.jpg?w=640",
-      "ticket_url": "https://54below.org/events/jason-graae-its-a-graae-night-for-singing-3/",
-      "tags": []
-    },
-    {
-      "id": "melissa-levis-52-dates-in-52-weeks-54-below",
-      "title": "Melissa Levis: 52 Dates in 52 Weeks",
-      "venue": "54 Below",
-      "category": "off-broadway",
-      "status": "upcoming",
-      "genre": "cabaret",
-      "opening_date": "2027-01-06",
-      "closing_date": "2027-01-06",
-      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/52Datesin52WeeksPostcard-bcb869616181fff55b0acf5c290b92ba.jpg?w=640",
-      "ticket_url": "https://54below.org/events/melissa-levis-52-dates-in-52-weeks/",
-      "tags": []
-    },
-    {
-      "id": "reparations-harlem-stage",
-      "title": "Reparations",
-      "venue": "Harlem Stage",
-      "category": "off-broadway",
-      "status": "upcoming",
-      "genre": "drama",
-      "opening_date": "2027-02-25",
-      "closing_date": "2027-03-13",
-      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/reparations.png?w=300",
-      "ticket_url": "https://www.eventbrite.com/e/reparations-tickets-2004455906575?utm_provider=Other",
+      "opening_date": "2027-02-03",
+      "closing_date": "2027-02-20",
+      "image_url": "https://www.theatermania.com/wp-content/uploads/sites/4/2026/12/ClientFile643620.jpeg?w=420",
+      "ticket_url": "https://ci.ovationtix.com/34289/production/1298730?utm_source=theatermania&utm_medium=affiliate&utm_campaign=tmlisting&utm_provider=OvationTix",
+      "lat": 40.6954372,
+      "lng": -73.9047413,
       "tags": []
     },
     {
